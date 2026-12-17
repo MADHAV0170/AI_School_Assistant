@@ -9,7 +9,7 @@ from difflib import SequenceMatcher
 app = Flask(__name__)
 
 BASE_DIR = Path(__file__).resolve().parent
-KNOWLEDGE_FILE = BASE_DIR / "knowledge.json"
+KNOWLEDGE_FILE = BASE_DIR / "knowledge_base.json"
 
 FALLBACK_ANSWER = (
     "I couldn't find a reliable answer to that question in my DPS Hapur "
