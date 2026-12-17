@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DPS Hapur | School Help Desk</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<canvas id="particleCanvas"></canvas>
+
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+        <div class="sidebar-brand">
+            <div class="brand-icon">D</div>
+            <span>DPS Help Desk</span>
+        </div>
+        <button class="icon-button" id="closeSidebarBtn" title="Hide sidebar">✕</button>
+    </div>
+
+    <button class="new-chat" id="newChatBtn">＋ New conversation</button>
+
+    <p class="sidebar-label">SCHOOL INFORMATION</p>
+
+    <nav class="category-list">
+        <button class="category-btn" data-query="Tell me about DPS Hapur">
+            <span>🏫</span> About our school
+        </button>
+        <button class="category-btn" data-query="How can I get admission to DPS Hapur?">
+            <span>📝</span> Admissions
+        </button>
+        <button class="category-btn" data-query="What are the school timings?">
+            <span>🕒</span> School timings
+        </button>
+        <button class="category-btn" data-query="Where can I find the fee structure?">
+            <span>💳</span> Fee information
+        </button>
+        <button class="category-btn" data-query="Tell me about school transport">
+            <span>🚌</span> Transport
+        </button>
+        <button class="category-btn" data-query="What facilities does DPS Hapur have?">
+            <span>🏀</span> Facilities
+        </button>
+        <button class="category-btn" data-query="How can I contact the school?">
+            <span>☎️</span> Contact details
+        </button>
+        <button class="category-btn" data-query="Where can I find the latest school notices?">
+            <span>📢</span> Notices and updates
+        </button>
+        <button class="category-btn" data-query="What are the school clubs and activities?">
+            <span>🎨</span> Clubs and activities
+        </button>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <span class="online-dot"></span> Local school information
+        <small>Designed for DPS Hapur</small>
+    </div>
+</aside>
+
+<main class="main-content" id="mainContent">
+
+    <header class="topbar">
+        <button class="icon-button menu-button" id="openSidebarBtn"
+                title="Show sidebar">☰</button>
+        <div class="topbar-right">
+            <span class="offline-label">
+                <span class="online-dot"></span> School Help Desk
+            </span>
+        </div>
+    </header>
+
+    <section class="home-screen" id="homeScreen">
+        <div class="hero">
+            <div class="hero-symbol">D</div>
+
+            <h1>DPS <span>HELP DESK</span></h1>
+            <p class="subtitle">Your school information, all in one place.</p>
+
+            <p class="welcome-text">How can we help you today?</p>
+
+            <form class="search-box" id="homeForm">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="text"
+                    id="homeInput"
+                    placeholder="Ask anything about DPS Hapur..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" class="send-button" aria-label="Search">➜</button>
+            </form>
+
+            <div class="quick-actions">
+                <button class="quick-button" id="dpsBtn">
+                    <span class="quick-icon">🏫</span>
+                    <span>DPS HAPUR</span>
+                </button>
+
+                <button class="quick-button" id="surpriseBtn">
+                    <span class="quick-icon">✦</span>
+                    <span>Surprise Me</span>
+                </button>
+            </div>
+
+            <p class="hint">Ask about admissions, timings, fees, transport, facilities and more.</p>
+        </div>
+
+        <footer class="home-footer">
+            Delhi Public School, Hapur · School Help Desk
+        </footer>
+    </section>
+
+    <section class="chat-screen" id="chatScreen" hidden>
+        <div class="chat-heading">
+            <div class="chat-heading-icon">D</div>
+            <div>
+                <h2>DPS School Help Desk</h2>
+                <p>Information assistant for students and parents</p>
+            </div>
+        </div>
+
+        <div class="messages" id="chatMessages">
+            <div class="message bot">
+                Welcome to the DPS Hapur School Help Desk. What would you like to know?
+            </div>
+        </div>
+
+        <form class="chat-input-area" id="chatForm">
+            <input
+                type="text"
+                id="chatInput"
+                placeholder="Ask a school-related question..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" class="send-button" aria-label="Send">➜</button>
+        </form>
+
+        <p class="chat-note">
+            For information that is not listed here, please contact the school office.
+        </p>
+    </section>
+
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
