@@ -1,666 +1,2901 @@
 {
   "metadata": {
-    "school_name": "Delhi Public School",
-    "tagline": "Knowledge, Character & Excellence (Sample School)",
+    "school_name": "Delhi Public School, Hapur",
+    "tagline": "Service Before Self",
     "is_sample_data": true,
-    "disclaimer": "All school timings, fees, dates, policies, and contact details in this file are SAMPLE data created for educational project purposes. Edit this JSON file to customize it for your own school.",
-    "office_contact_fallback": "Sample School Office (+91-00000-00000 | info@sample-school.edu.example, Mon-Sat 8:30 AM - 2:30 PM)"
+    "disclaimer": "Verified basic facts (name, motto, location, establishment year, labs, clubs, sports, libraries, Balvatika to Class XII) are included from existing project notes. Items marked [Sample / Verify with Office] are placeholders and should be updated with official DPS Hapur details.",
+    "office_contact_fallback": "DPS Hapur School Office (Delhi Road, Preet Vihar, Hapur, UP - 245101)"
   },
   "faqs": [
     {
-      "id": "TIM-01",
-      "category": "School timings",
-      "question": "What are the regular school timings?",
-      "variations": [
-        "When does school start and end?",
-        "School timing kya hai?",
-        "School kab khulta hai aur chhutti kab hoti hai?",
-        "What time do classes begin?",
-        "Daily school hours"
-      ],
-      "keywords": ["timing", "timings", "hours", "start", "end", "chhutti", "samay", "kab"],
-      "answer": "[Sample Info] Regular school timings are 8:00 AM to 2:00 PM (Monday to Friday) for Classes I to XII. Pre-Primary (Nursery to KG) timings are 8:30 AM to 12:30 PM. Gates open at 7:40 AM."
-    },
-    {
-      "id": "TIM-02",
-      "category": "School timings",
-      "question": "Are school timings different on Saturdays?",
-      "variations": [
-        "Is Saturday a half day?",
-        "Saturday ko school timing kya hai?",
-        "Is school open on Saturday?",
-        "Weekend class hours"
-      ],
-      "keywords": ["saturday", "weekend", "half day", "shanivar", "open"],
-      "answer": "[Sample Info] On working Saturdays (1st, 3rd, and 5th Saturdays), school runs on a half-day activity schedule from 8:00 AM to 12:00 PM. The 2nd and 4th Saturdays are holidays for students."
-    },
-    {
-      "id": "TIM-03",
-      "category": "School timings",
-      "question": "Do school timings change in summer and winter?",
-      "variations": [
-        "What are the winter school timings?",
-        "Summer vs winter schedule",
-        "Sardi aur garmi mein school timing",
-        "Seasonal timing change"
-      ],
-      "keywords": ["summer", "winter", "sardi", "garmi", "seasonal", "timing"],
-      "answer": "[Sample Info] Yes. Summer timings (April to October) are 7:45 AM to 1:45 PM, and Winter timings (November to February) are 8:30 AM to 2:30 PM. Any official change is notified through the school notice board."
-    },
-    {
-      "id": "TIM-04",
-      "category": "School timings",
-      "question": "What is the lunch break and morning assembly time?",
-      "variations": [
-        "When is recess or lunch break?",
-        "Morning prayer time",
-        "Assembly aur lunch kab hota hai?",
-        "Break schedule"
-      ],
-      "keywords": ["assembly", "lunch", "recess", "break", "prayer", "tiffin"],
-      "answer": "[Sample Info] Morning assembly is held from 8:00 AM to 8:20 AM. There is a short fruit break at 10:15 AM (10 minutes) and the main lunch break is from 11:45 AM to 12:15 PM."
-    },
-    {
-      "id": "TIM-05",
-      "category": "School timings",
-      "question": "What are the school office and visiting hours for parents?",
-      "variations": [
-        "When can parents visit the school office?",
-        "Principal meeting hours",
-        "Office timing kya hai?",
-        "Accounts office timings"
-      ],
-      "keywords": ["office", "parents", "visiting", "principal", "meeting", "hours"],
-      "answer": "[Sample Info] The school reception and fee office are open Monday to Saturday from 8:30 AM to 2:30 PM. Parents wishing to meet the Principal or teachers are requested to book a slot between 12:30 PM and 2:00 PM."
-    },
-
-    {
-      "id": "ADM-01",
-      "category": "Admission procedures",
-      "question": "How can I apply for admission to the school?",
-      "variations": [
-        "What is the admission process?",
-        "Admission kaise hota hai?",
-        "How to get admission in this school?",
-        "Steps for new admission"
-      ],
-      "keywords": ["admission", "apply", "process", "procedure", "form", "dakhila"],
-      "answer": "[Sample Info] The admission process has 4 steps: (1) Collect or submit the registration form at the Admission Office or school portal, (2) Attend an informal interaction (Nursery-Class I) or basic readiness test (Class II onward), (3) Document verification, and (4) Fee submission to confirm the seat."
-    },
-    {
-      "id": "ADM-02",
-      "category": "Admission procedures",
-      "question": "What documents are required for admission?",
-      "variations": [
-        "Documents needed for new student registration",
-        "Admission ke liye kya documents chahiye?",
-        "Required certificates for admission",
-        "Transfer certificate requirement"
-      ],
-      "keywords": ["documents", "certificate", "birth", "tc", "transfer", "photos", "kagaz"],
-      "answer": "[Sample Info] Required documents include: Birth Certificate copy, Transfer Certificate (TC) from the previous school (for Class II and above), previous year's report card, 4 passport-size photographs of the student, 2 family photographs, and address/ID proof of parents."
-    },
-    {
-      "id": "ADM-03",
-      "category": "Admission procedures",
-      "question": "What is the minimum age limit for Nursery and Class 1 admission?",
-      "variations": [
-        "Age criteria for admission",
-        "Nursery admission age limit",
-        "Class 1 mein admission ki age kya hai?",
-        "Minimum age for Kindergarten"
-      ],
-      "keywords": ["age", "limit", "criteria", "nursery", "class 1", "kg", "umar"],
-      "answer": "[Sample Info] As per standard sample guidelines, a child should be at least 3+ years for Nursery, 4+ years for LKG, 5+ years for UKG, and 6+ years for Class I as of March 31 of the academic year."
-    },
-    {
-      "id": "ADM-04",
-      "category": "Admission procedures",
-      "question": "When do admissions open for the new academic session?",
-      "variations": [
-        "Admission dates and schedule",
-        "New session admission kab start hota hai?",
-        "Registration opening month",
-        "When can we take admission forms?"
-      ],
-      "keywords": ["open", "dates", "session", "registration", "when", "kab", "month"],
-      "answer": "[Sample Info] Registrations for the new academic session (April–March) typically open in November and continue until seats are filled, usually by February. Mid-term transfers are considered subject to seat availability."
-    },
-    {
-      "id": "ADM-05",
-      "category": "Admission procedures",
-      "question": "Is there an entrance test for admission?",
-      "variations": [
-        "Do students have to write an admission test?",
-        "Admission ke liye exam hota hai kya?",
-        "Interaction or written test for Class 6 or 9",
-        "Admission test syllabus"
-      ],
-      "keywords": ["entrance", "test", "exam", "interview", "interaction", "written"],
-      "answer": "[Sample Info] For Nursery to Class I, there is only a friendly parent-child interaction. For Classes II to IX and XI, a basic aptitude assessment in English, Mathematics, and Science is conducted to understand the student's readiness."
-    },
-
-    {
-      "id": "SUB-01",
-      "category": "Subjects and curriculum",
-      "question": "Which curriculum or board does the school follow?",
-      "variations": [
-        "Is the school CBSE or ICSE?",
-        "School kis board se affiliated hai?",
-        "What syllabus is taught?",
-        "Education board details"
-      ],
-      "keywords": ["board", "cbse", "icse", "curriculum", "syllabus", "affiliation"],
-      "answer": "[Sample Info] Delhi Public School follows the CBSE-aligned NCERT curriculum framework from Balvatika/Nursery to Class XII, emphasizing activity-based and competency-oriented learning."
-    },
-    {
-      "id": "SUB-02",
-      "category": "Subjects and curriculum",
-      "question": "What subjects are taught in Primary and Middle classes?",
-      "variations": [
-        "Subjects for Class 1 to 8",
-        "Primary aur middle school mein kaun se subjects hote hain?",
-        "List of subjects in middle wing",
-        "Languages taught in school"
-      ],
-      "keywords": ["primary", "middle", "subjects", "vishay", "english", "hindi", "math", "science"],
-      "answer": "[Sample Info] Primary & Middle classes (Classes I–VIII) cover English, Hindi, Mathematics, Environmental Studies/Science, Social Science, Computer Science/Coding, General Knowledge, Art & Craft, Music, and Physical Education. A third language (Sanskrit or French) is introduced in Classes VI–VIII."
-    },
-    {
-      "id": "SUB-03",
-      "category": "Subjects and curriculum",
-      "question": "Which streams are offered in Class 11 and Class 12?",
-      "variations": [
-        "Senior secondary streams available",
-        "11th aur 12th mein kaun si streams hain?",
-        "Does the school offer Science, Commerce and Humanities?",
-        "Optional subjects in Class 11"
-      ],
-      "keywords": ["stream", "streams", "11", "12", "science", "commerce", "arts", "humanities"],
-      "answer": "[Sample Info] For Classes XI and XII, three streams are available: (1) Science (Physics, Chemistry, Mathematics/Biology), (2) Commerce (Accountancy, Business Studies, Economics), and (3) Humanities/Arts (History, Political Science, Sociology/Psychology). Optional electives include Computer Science, Artificial Intelligence, Informatics Practices, and Physical Education."
-    },
-    {
-      "id": "SUB-04",
-      "category": "Subjects and curriculum",
-      "question": "Does the school teach Artificial Intelligence and Coding?",
-      "variations": [
-        "Are computer and AI classes included?",
-        "Kya school mein AI aur coding sikhate hain?",
-        "Robotics and computer curriculum",
-        "STEM subjects"
-      ],
-      "keywords": ["ai", "artificial intelligence", "coding", "computer", "python", "robotics", "stem"],
-      "answer": "[Sample Info] Yes! Basic Computer Literacy starts from Class I, block coding and Python programming are taught from Class VI onward, and Artificial Intelligence is offered as a skill/elective module for Classes VIII to XII."
-    },
-    {
-      "id": "SUB-05",
-      "category": "Subjects and curriculum",
-      "question": "What co-curricular and sports activities are part of the curriculum?",
-      "variations": [
-        "Extra curricular activities in school",
-        "Clubs and hobbies offered",
-        "Padhai ke alawa aur kya activities hoti hain?",
-        "Art, music, and sports programs"
-      ],
-      "keywords": ["clubs", "activities", "cocurricular", "extracurricular", "music", "dance", "art", "sports"],
-      "answer": "[Sample Info] Students participate in weekly club periods including Science Club, Eco Club, Coding & Robotics Club, Debate & Literary Club, Music, Dance, Visual Arts, Yoga, and Taekwondo."
-    },
-
-    {
-      "id": "FAC-01",
-      "category": "School facilities",
-      "question": "What laboratory facilities are available in the school?",
-      "variations": [
-        "Does the school have science and computer labs?",
-        "School mein kaun kaun si labs hain?",
-        "Practical lab facilities",
-        "Atal Tinkering Lab or STEM lab"
-      ],
-      "keywords": ["lab", "labs", "laboratory", "science", "computer", "physics", "chemistry", "biology"],
-      "answer": "[Sample Info] The sample campus includes dedicated Physics, Chemistry, Biology, Mathematics, and Computer Science laboratories, along with a STEM/Innovation Tinkering Lab equipped with basic electronics and 3D-printing tools."
-    },
-    {
-      "id": "FAC-02",
-      "category": "School facilities",
-      "question": "Is school transport or bus facility available?",
-      "variations": [
-        "Does the school provide bus service?",
-        "School bus facility hai kya?",
-        "Transport routes and safety",
-        "GPS enabled buses"
-      ],
-      "keywords": ["bus", "transport", "van", "route", "pickup", "drop", "gaadi"],
-      "answer": "[Sample Info] Yes, sample transport routes cover major nearby residential sectors. All sample school buses are equipped with GPS tracking, CCTV cameras, speed governors, and a female attendant."
-    },
-    {
-      "id": "FAC-03",
-      "category": "School facilities",
-      "question": "Tell me about the school library.",
-      "variations": [
-        "Library facilities and timings",
-        "Kitni books hain library mein?",
-        "Can students borrow books from the library?",
-        "Reading room"
-      ],
-      "keywords": ["library", "books", "reading", "borrow", "kitab", "pustakalaya"],
-      "answer": "[Sample Info] The school features Junior and Senior libraries with over 8,000 sample fiction, reference, and competitive-exam books, plus newspapers and magazines. Every class has a weekly library period and students may borrow up to 2 books for 7 days."
-    },
-    {
-      "id": "FAC-04",
-      "category": "School facilities",
-      "question": "What sports and playground facilities does the school offer?",
-      "variations": [
-        "Games and sports ground",
-        "Khelne ke liye kya suvidha hai?",
-        "Sports facilities in campus",
-        "Indoor and outdoor games"
-      ],
-      "keywords": ["sports", "playground", "ground", "cricket", "football", "basketball", "indoor", "khel"],
-      "answer": "[Sample Info] Facilities include a multipurpose athletic ground, football field, basketball and volleyball courts, cricket practice nets, and an indoor games room for chess, table tennis, and carrom."
-    },
-    {
-      "id": "FAC-05",
-      "category": "School facilities",
-      "question": "Are medical room, smart classrooms, and drinking water facilities available?",
-      "variations": [
-        "Medical and first aid facility",
-        "Smart board classrooms",
-        "Infirmary and safety on campus",
-        "CCTV and RO water"
-      ],
-      "keywords": ["medical", "infirmary", "nurse", "first aid", "smart", "classroom", "cctv", "water", "canteen"],
-      "answer": "[Sample Info] Yes. All classrooms are smart-board enabled with proper ventilation, CCTV surveillance covers corridors and gates, RO drinking water stations are on every floor, and a staffed medical infirmary handles first aid."
-    },
-
-    {
-      "id": "EXM-01",
-      "category": "Examination information",
-      "question": "What is the examination pattern for the academic year?",
-      "variations": [
-        "How many exams are held in a year?",
-        "Exam pattern kya hai?",
-        "Term 1 and Term 2 exams",
-        "Periodic tests and final exams"
-      ],
-      "keywords": ["exam", "examination", "pattern", "term", "unit", "periodic", "pariksha"],
-      "answer": "[Sample Info] The academic year is divided into two terms: Term 1 (April–September) and Term 2 (October–March). Each term includes a Periodic Test (20 marks), Internal Assessment/Notebooks/Projects (10–20 marks), and a Half-Yearly or Annual Examination (80 marks)."
-    },
-    {
-      "id": "EXM-02",
-      "category": "Examination information",
-      "question": "When are the Half-Yearly and Annual exams conducted?",
-      "variations": [
-        "Exam dates and schedule",
-        "Final exam kab hote hain?",
-        "Half yearly exam month",
-        "When is the date sheet released?"
-      ],
-      "keywords": ["dates", "schedule", "half yearly", "annual", "final", "datesheet", "kab"],
-      "answer": "[Sample Info] Half-Yearly (Term 1) exams are generally held in mid-September, and Annual (Term 2) exams take place in late February to mid-March. Date sheets are published at least 3 weeks before exams."
-    },
-    {
-      "id": "EXM-03",
-      "category": "Examination information",
-      "question": "What is the minimum passing percentage and attendance requirement?",
-      "variations": [
-        "Passing marks in exams",
-        "Pass hone ke liye kitne marks chahiye?",
-        "Minimum attendance needed for exams",
-        "Promotion criteria"
-      ],
-      "keywords": ["passing", "marks", "percentage", "attendance", "promotion", "fail", "pass"],
-      "answer": "[Sample Info] Students must score at least 33% overall (and in theory + practical separately where applicable) to pass a subject, and maintain a minimum of 75% attendance during the academic session."
-    },
-    {
-      "id": "EXM-04",
-      "category": "Examination information",
-      "question": "When are report cards issued and Parent-Teacher Meetings (PTM) held?",
-      "variations": [
-        "PTM dates and report card",
-        "Result kab aata hai?",
-        "Parent teacher meeting schedule",
-        "How do parents check exam results?"
-      ],
-      "keywords": ["result", "report card", "ptm", "parent teacher", "meeting", "marks"],
-      "answer": "[Sample Info] Report cards are shared during scheduled Parent-Teacher Meetings (PTMs), typically held 2 weeks after each term exam (early October for Term 1 and late March for Annual results)."
-    },
-    {
-      "id": "EXM-05",
-      "category": "Examination information",
-      "question": "What happens if a student misses an exam due to illness?",
-      "variations": [
-        "Medical leave during exams",
-        "Agar exam miss ho jaye toh kya karein?",
-        "Re-test policy for sick students",
-        "Absent in exam rules"
-      ],
-      "keywords": ["miss", "absent", "sick", "illness", "medical", "retest", "leave"],
-      "answer": "[Sample Info] If a student misses an exam due to genuine medical reasons, parents must inform the class teacher on the same morning and submit a valid medical certificate within 3 days. Re-assessment or average marking is decided by the Examination Cell."
-    },
-
-    {
-      "id": "HOL-01",
-      "category": "Holidays and vacations",
-      "question": "When is the summer vacation?",
-      "variations": [
-        "Summer break dates",
-        "Garmi ki chhutti kab hoti hai?",
-        "How long are summer holidays?",
-        "School reopening after summer break"
-      ],
-      "keywords": ["summer", "vacation", "break", "garmi", "chhutti", "holiday"],
-      "answer": "[Sample Info] Summer vacation is typically scheduled for about 5–6 weeks from the third week of May to the end of June. School usually reopens in the first week of July."
-    },
-    {
-      "id": "HOL-02",
-      "category": "Holidays and vacations",
-      "question": "When are the winter vacations and festive breaks?",
-      "variations": [
-        "Winter break dates",
-        "Sardi ki chhutti aur Diwali break",
-        "Christmas and Dussehra holidays",
-        "Festival vacation schedule"
-      ],
-      "keywords": ["winter", "sardi", "diwali", "dussehra", "christmas", "festival", "break"],
-      "answer": "[Sample Info] Sample festive and winter breaks include a 4-day Dussehra break (October), a 5-day Diwali break (October/November), and a 12–15 day Winter Vacation starting around December 25 to early January."
-    },
-    {
-      "id": "HOL-03",
-      "category": "Holidays and vacations",
-      "question": "Which national and public holidays does the school observe?",
-      "variations": [
-        "List of gazetted holidays",
-        "Public holidays in school calendar",
-        "Republic Day and Independence Day",
-        "Chhutti ki list"
-      ],
-      "keywords": ["national", "public", "gazetted", "holidays", "republic", "independence", "gandhi"],
-      "answer": "[Sample Info] The school remains closed for regular classes on gazetted public holidays such as Holi, Good Friday, Eid-ul-Fitr, Gandhi Jayanti, Guru Nanak Jayanti, and Christmas. Special morning celebrations are held for Republic Day (Jan 26) and Independence Day (Aug 15)."
-    },
-    {
-      "id": "HOL-04",
-      "category": "Holidays and vacations",
-      "question": "How are sudden weather or emergency holidays announced?",
-      "variations": [
-        "Rainy day or cold wave holiday notice",
-        "Barish ya thand ki chhutti kaise pata chalegi?",
-        "Emergency school closure updates",
-        "DM order holiday"
-      ],
-      "keywords": ["rain", "weather", "emergency", "notice", "sudden", "cold", "heatwave", "barish"],
-      "answer": "[Sample Info] Sudden weather closures or District Magistrate holiday orders are communicated via SMS/WhatsApp broadcast to registered parent numbers and posted on the school notice board by 7:00 AM."
-    },
-    {
-      "id": "HOL-05",
-      "category": "Holidays and vacations",
-      "question": "What is the leave application procedure for students?",
-      "variations": [
-        "How to apply for student leave?",
-        "Chhutti ke liye application kaise dein?",
-        "Leave rules for students",
-        "Medical leave note"
-      ],
-      "keywords": ["leave", "application", "absent", "permission", "sick leave"],
-      "answer": "[Sample Info] For 1–2 days of leave, parents should write a note in the student almanac/diary signed by the parent. For 3 or more days of medical leave, a formal application addressed to the Principal along with a doctor's prescription is required."
-    },
-
-    {
-      "id": "EVT-01",
-      "category": "School events",
-      "question": "What major annual events are celebrated at the school?",
-      "variations": [
-        "List of school functions and events",
-        "School mein kaun se events hote hain?",
-        "Annual Day and Sports Day",
-        "Cultural programs"
-      ],
-      "keywords": ["events", "annual", "function", "celebration", "program", "cultural"],
-      "answer": "[Sample Info] Key annual events include the Annual Cultural Day (November), Annual Sports Meet (December), Science & AI Exhibition (January), Investiture Ceremony (May), and Teachers' Day & Children's Day celebrations."
-    },
-    {
-      "id": "EVT-02",
-      "category": "School events",
-      "question": "Does the school organize a Science or AI Exhibition?",
-      "variations": [
-        "Science fair and project exhibition",
-        "Kya school mein science exhibition hoti hai?",
-        "Tech fest and innovation fair",
-        "Student project showcase"
-      ],
-      "keywords": ["exhibition", "science fair", "ai", "project", "model", "stem", "tech"],
-      "answer": "[Sample Info] Yes! The school hosts an Annual STEM, Science & AI Exhibition every January where students present working science models, robotics prototypes, and software/AI projects."
-    },
-    {
-      "id": "EVT-03",
-      "category": "School events",
-      "question": "How can students participate in inter-house and inter-school competitions?",
-      "variations": [
-        "House competitions and debates",
-        "Competition mein part kaise lein?",
-        "Olympiads, quiz, and sports trials",
-        "School house system"
-      ],
-      "keywords": ["competition", "interhouse", "interschool", "quiz", "debate", "olympiad", "house"],
-      "answer": "[Sample Info] Students are divided into four houses (Red, Blue, Green, and Yellow). Notices for debates, quizzes, art contests, Olympiads, and sports trials are announced in morning assembly and students can enroll through their House In-charge or Class Teacher."
-    },
-    {
-      "id": "EVT-04",
-      "category": "School events",
-      "question": "Are educational trips and picnics organized by the school?",
-      "variations": [
-        "School picnic and field trips",
-        "Kya school picnic ya tour par le jata hai?",
-        "Excursions and museum visits",
-        "Educational tour policy"
-      ],
-      "keywords": ["trip", "picnic", "excursion", "tour", "field", "visit"],
-      "answer": "[Sample Info] Yes, age-appropriate educational excursions (science museums, planetariums, heritage sites, and nature parks) are arranged once a year with written parent consent and teacher supervision."
-    },
-    {
-      "id": "EVT-05",
-      "category": "School events",
-      "question": "Are parents invited to Annual Day and Sports Day?",
-      "variations": [
-        "Can parents attend school functions?",
-        "Kya parents Annual Function dekh sakte hain?",
-        "Parent invitation for school events"
-      ],
-      "keywords": ["parents", "invited", "annual day", "sports day", "attend", "guests"],
-      "answer": "[Sample Info] Yes! Parents and guardians are warmly invited to major functions such as Annual Day, Sports Day, and the Science & AI Exhibition. Invitation passes are sent home a week prior to the event."
-    },
-
-    {
-      "id": "FEE-01",
-      "category": "Fees and payment information",
-      "question": "What is the sample school fee structure?",
-      "variations": [
-        "How much is the school fee?",
-        "School ki fees kitni hai?",
-        "Monthly or quarterly fee details",
-        "Tuition fee"
-      ],
-      "keywords": ["fee", "fees", "structure", "tuition", "cost", "kitni", "paisa"],
-      "answer": "[Sample Info] Sample indicative tuition fees are: Pre-Primary ₹2,800/month, Classes I–V ₹3,200/month, Classes VI–VIII ₹3,600/month, Classes IX–X ₹4,100/month, and Classes XI–XII ₹4,600/month (billed quarterly). Bus/transport fees vary by distance. Please check with the school office for actual figures."
-    },
-    {
-      "id": "FEE-02",
-      "category": "Fees and payment information",
-      "question": "How can school fees be paid?",
-      "variations": [
-        "Payment methods for fees",
-        "Fees kaise jama karein?",
-        "Online fee payment options",
-        "UPI, net banking, or cheque payment"
-      ],
-      "keywords": ["pay", "payment", "online", "upi", "cheque", "bank", "jama", "portal"],
-      "answer": "[Sample Info] Fees are collected quarterly and can be paid online via UPI, Net Banking, or Debit/Credit Card on the parent portal, or offline by crossed cheque/demand draft at the School Accounts Counter."
-    },
-    {
-      "id": "FEE-03",
-      "category": "Fees and payment information",
-      "question": "What are the fee due dates and late fee rules?",
-      "variations": [
-        "Last date to pay school fees",
-        "Late fee fine kitna lagta hai?",
-        "Quarterly fee schedule",
-        "Fee deadline"
-      ],
-      "keywords": ["due", "deadline", "last date", "late", "fine", "penalty", "quarterly"],
-      "answer": "[Sample Info] Quarterly fees are due by the 10th of April, July, October, and January. A nominal sample late fee of ₹100 per week applies after the 15th of the due month."
-    },
-    {
-      "id": "FEE-04",
-      "category": "Fees and payment information",
-      "question": "Does the school offer any sibling discount or merit scholarship?",
-      "variations": [
-        "Scholarship and fee concession",
-        "Kya sibling discount ya scholarship milti hai?",
-        "Fee waiver for meritorious students",
-        "Financial aid"
-      ],
-      "keywords": ["scholarship", "discount", "sibling", "concession", "waiver", "merit"],
-      "answer": "[Sample Info] In this sample policy, a 10% tuition fee concession is offered for the younger sibling when two or more children study together, and merit scholarships (up to 25%) are available for top academic achievers in Classes IX–XII."
-    },
-    {
-      "id": "FEE-05",
-      "category": "Fees and payment information",
-      "question": "How do I get a duplicate fee receipt or fee certificate?",
-      "variations": [
-        "Fee receipt lost",
-        "Fee receipt kaise milegi?",
-        "Income tax tuition fee certificate",
-        "Download fee receipt"
-      ],
-      "keywords": ["receipt", "certificate", "duplicate", "slip", "tax", "accounts"],
-      "answer": "[Sample Info] Duplicate fee receipts and annual tuition fee certificates can be requested from the Accounts Office during office hours (8:30 AM – 2:30 PM) with a written parent request, or downloaded from the parent fee portal."
-    },
-
-    {
-      "id": "CON-01",
-      "category": "Contact information",
-      "question": "What is the school phone number and email address?",
-      "variations": [
-        "School contact number",
-        "School ka phone number aur email kya hai?",
-        "Helpline number",
-        "How to contact the school?"
-      ],
-      "keywords": ["phone", "number", "email", "contact", "helpline", "call", "sampark"],
-      "answer": "[Sample Info] Sample Reception Helpline: +91-00000-00000 | Sample Email: info@sample-school.edu.example | Sample Admissions Desk: admissions@sample-school.edu.example. (Replace with your real school contact details.)"
-    },
-    {
-      "id": "CON-02",
-      "category": "Contact information",
-      "question": "What is the school address and location?",
-      "variations": [
-        "Where is the school located?",
-        "School kahan par hai?",
-        "Campus address",
-        "Directions to school"
-      ],
-      "keywords": ["address", "location", "where", "kahan", "campus", "map", "pata"],
-      "answer": "[Sample Info] Delhi Public School, Plot 12, Knowledge Park Road, Sample Nagar, Pin Code - 100001. Nearby landmark: City Central Park."
-    },
-    {
-      "id": "CON-03",
-      "category": "Contact information",
-      "question": "How can parents contact the Transport In-charge?",
-      "variations": [
-        "Bus driver or transport helpline",
-        "Transport office contact",
-        "School bus late ho toh kisko call karein?"
-      ],
-      "keywords": ["transport", "bus", "helpline", "driver", "incharge", "route"],
-      "answer": "[Sample Info] For bus route queries or delays, parents can contact the Sample Transport Desk at +91-00000-00001 (7:00 AM – 3:30 PM) or email transport@sample-school.edu.example."
-    },
-    {
-      "id": "CON-04",
-      "category": "Contact information",
-      "question": "How can I apply for a Transfer Certificate (TC) or Bonafide Certificate?",
-      "variations": [
-        "Where to submit TC application?",
-        "Bonafide certificate kaise banwayein?",
-        "School leaving certificate process"
-      ],
-      "keywords": ["tc", "transfer certificate", "bonafide", "leaving", "office", "admin"],
-      "answer": "[Sample Info] Applications for a Transfer Certificate (TC) or Bonafide Certificate must be submitted in writing by parents at the Admin Office at least 15 days in advance, along with library and fee clearance."
-    },
-    {
-      "id": "CON-05",
-      "category": "Contact information",
-      "question": "What is the school website and notice board portal?",
-      "variations": [
-        "Official school website link",
-        "School website kya hai?",
-        "Where are school circulars posted?"
-      ],
-      "keywords": ["website", "portal", "url", "circular", "notice", "online"],
-      "answer": "[Sample Info] Sample School Website: https://www.sample-school.edu.example. All circulars, homework updates, and event notices are posted under the 'Student & Parent Corner' section."
-    },
-
-    {
       "id": "GEN-01",
       "category": "General school information",
-      "question": "Tell me about the school, its motto, and vision.",
+      "question": "What is the full name of the school?",
       "variations": [
-        "About the school",
-        "School ke baare mein batao",
-        "School motto and mission",
-        "Who runs this school?"
+        "Full name of DPS Hapur",
+        "School full name"
       ],
-      "keywords": ["about", "motto", "vision", "mission", "school", "history", "baare"],
-      "answer": "[Sample Info] Delhi Public School is a co-educational K–12 sample school (Nursery to Class XII) founded with the motto 'Knowledge, Character & Excellence'. Its vision is to blend strong academics with ethics, creativity, and digital skills."
+      "keywords": [
+        "full name",
+        "school name",
+        "dps hapur",
+        "delhi public school"
+      ],
+      "answer": "The full name of the school is Delhi Public School, Hapur (DPS Hapur)."
     },
     {
       "id": "GEN-02",
       "category": "General school information",
-      "question": "What is the school uniform and dress code?",
+      "question": "Where is DPS Hapur located?",
       "variations": [
-        "School uniform details",
-        "School dress kya hai?",
-        "Winter and summer uniform",
-        "PT uniform days"
+        "DPS Hapur location",
+        "Where is the school situated?"
       ],
-      "keywords": ["uniform", "dress", "code", "kapde", "pt", "house", "shoes"],
-      "answer": "[Sample Info] Summer uniform: White half-sleeve shirt with school crest, navy blue trousers/skirt, school tie & belt, and black shoes. Winter uniform: Navy blue blazer/sweater with full-sleeve shirt. House T-shirts and white canvas shoes are worn on Wednesdays and Saturdays for PT."
+      "keywords": [
+        "located",
+        "location",
+        "where",
+        "preet vihar",
+        "delhi road",
+        "hapur"
+      ],
+      "answer": "DPS Hapur is located on Delhi Road, Preet Vihar, Hapur, Uttar Pradesh - 245101."
     },
     {
       "id": "GEN-03",
       "category": "General school information",
-      "question": "What are the discipline and mobile phone rules for students?",
+      "question": "When was DPS Hapur established?",
       "variations": [
-        "Are mobile phones allowed in school?",
-        "School mein phone le ja sakte hain kya?",
-        "Student code of conduct",
-        "School rules and regulations"
+        "Establishment year of DPS Hapur",
+        "When did DPS Hapur start?"
       ],
-      "keywords": ["mobile", "phone", "rules", "discipline", "conduct", "allowed", "gadget"],
-      "answer": "[Sample Info] Students are strictly not allowed to bring mobile phones, smartwatches, or personal electronic gadgets to school unless specifically permitted for a teacher-supervised project. Punctuality, neat uniform, and respectful behaviour are expected at all times."
+      "keywords": [
+        "established",
+        "founded",
+        "start",
+        "year",
+        "2004",
+        "2005"
+      ],
+      "answer": "Delhi Public School, Hapur came into existence in 2004-2005."
     },
     {
       "id": "GEN-04",
       "category": "General school information",
-      "question": "What is the student-teacher ratio and class size?",
+      "question": "Who founded the school?",
       "variations": [
-        "How many students are in one class?",
-        "Ek class mein kitne bachche hote hain?",
-        "Teacher student ratio"
+        "Founder of DPS Hapur",
+        "Who started DPS Hapur?"
       ],
-      "keywords": ["ratio", "class size", "students", "teachers", "section", "bachche"],
-      "answer": "[Sample Info] In this sample setup, each classroom has a maximum capacity of 32–35 students, maintaining an average student-teacher ratio of approximately 18:1 for personalized attention."
+      "keywords": [
+        "founded",
+        "founder",
+        "started",
+        "society"
+      ],
+      "answer": "[Verify with Office] DPS Hapur operates under the aegis of the Delhi Public School Society. For specific founder and managing committee names, please check the official DPS Hapur website or school office."
     },
     {
       "id": "GEN-05",
       "category": "General school information",
-      "question": "What can this AI School Helpdesk Chatbot help me with?",
+      "question": "Who manages the school?",
       "variations": [
-        "How do you work?",
-        "Tum kya kar sakte ho?",
-        "What questions can I ask here?",
-        "Helpdesk features"
+        "School management",
+        "Who runs DPS Hapur?"
       ],
-      "keywords": ["help", "chatbot", "features", "kya", "helpdesk", "assistant", "how"],
-      "answer": "I am the AI School Helpdesk Chatbot! I can answer general questions about school timings, admissions, subjects, facilities, exams, holidays, events, fees, and contact info using our editable JSON knowledge base. For privacy, please do not share passwords, Aadhaar/ID numbers, or private student records here."
+      "keywords": [
+        "manages",
+        "management",
+        "runs",
+        "administration",
+        "dps society"
+      ],
+      "answer": "[Verify with Office] The school is managed by its Managing Committee under the Delhi Public School Society along with the Principal and administrative team. Please refer to the official school website for current management details."
+    },
+    {
+      "id": "GEN-06",
+      "category": "General school information",
+      "question": "What is the motto of DPS Hapur?",
+      "variations": [
+        "School motto",
+        "Slogan of DPS Hapur"
+      ],
+      "keywords": [
+        "motto",
+        "slogan",
+        "service before self"
+      ],
+      "answer": "The motto of DPS Hapur is 'Service Before Self'."
+    },
+    {
+      "id": "GEN-07",
+      "category": "General school information",
+      "question": "What is the vision of the school?",
+      "variations": [
+        "Vision of DPS Hapur",
+        "What does the school aim to achieve?"
+      ],
+      "keywords": [
+        "vision",
+        "mission",
+        "aim",
+        "goal",
+        "global citizenship"
+      ],
+      "answer": "DPS Hapur aims to provide a world-class educational experience, encourage all-round development, and prepare students for global citizenship."
+    },
+    {
+      "id": "GEN-08",
+      "category": "General school information",
+      "question": "Is DPS Hapur co-educational?",
+      "variations": [
+        "Is it a co-ed school?",
+        "Do boys and girls study together?"
+      ],
+      "keywords": [
+        "co-educational",
+        "co-ed",
+        "boys",
+        "girls"
+      ],
+      "answer": "[Verify with Office] Yes, DPS Hapur is a co-educational school. Please confirm specific wing details with the school office if needed."
+    },
+    {
+      "id": "GEN-09",
+      "category": "General school information",
+      "question": "From which class does the school start?",
+      "variations": [
+        "Lowest class in DPS Hapur",
+        "Starting class at school"
+      ],
+      "keywords": [
+        "start",
+        "starting class",
+        "balvatika",
+        "nursery",
+        "begin"
+      ],
+      "answer": "DPS Hapur starts from Balvatika (Pre-Primary)."
+    },
+    {
+      "id": "GEN-10",
+      "category": "General school information",
+      "question": "Up to which class does the school provide education?",
+      "variations": [
+        "Highest class at DPS Hapur",
+        "Does DPS Hapur have Class 12?"
+      ],
+      "keywords": [
+        "up to",
+        "highest class",
+        "class 12",
+        "xii",
+        "senior secondary"
+      ],
+      "answer": "DPS Hapur provides education up to Class XII."
+    },
+    {
+      "id": "GEN-11",
+      "category": "General school information",
+      "question": "Is DPS Hapur affiliated with CBSE?",
+      "variations": [
+        "CBSE affiliation of DPS Hapur",
+        "Which board is DPS Hapur affiliated to?"
+      ],
+      "keywords": [
+        "affiliated",
+        "cbse",
+        "board",
+        "affiliation"
+      ],
+      "answer": "[Verify with Office] DPS Hapur follows the CBSE framework. Please verify the current CBSE affiliation status directly on the school's official website or with the school office."
+    },
+    {
+      "id": "GEN-12",
+      "category": "General school information",
+      "question": "What makes DPS Hapur different from other schools?",
+      "variations": [
+        "Special features of DPS Hapur",
+        "Why choose DPS Hapur?"
+      ],
+      "keywords": [
+        "different",
+        "unique",
+        "special",
+        "features",
+        "why choose"
+      ],
+      "answer": "DPS Hapur focuses on all-round development combining academics, three wing-wise libraries, dedicated science/computer/language labs, an Atal Tinkering Lab for STEM innovation, diverse clubs, and extensive sports facilities."
+    },
+    {
+      "id": "GEN-13",
+      "category": "General school information",
+      "question": "What is the official website of DPS Hapur?",
+      "variations": [
+        "DPS Hapur website link",
+        "Official site URL"
+      ],
+      "keywords": [
+        "official website",
+        "website",
+        "url",
+        "link",
+        "portal"
+      ],
+      "answer": "[Verify with Office] Official website URL is not stored in this offline sample file. Please verify the official DPS Hapur website address from the school office or school prospectus."
+    },
+    {
+      "id": "GEN-14",
+      "category": "General school information",
+      "question": "What is the school's affiliation number?",
+      "variations": [
+        "CBSE affiliation number of DPS Hapur",
+        "Affiliation no"
+      ],
+      "keywords": [
+        "affiliation number",
+        "cbse number",
+        "affiliation no"
+      ],
+      "answer": "[Verify with Office] The official CBSE affiliation number is not stored in this sample knowledge base. Please check the Mandatory Public Disclosure section on the official school website or contact the school office."
+    },
+    {
+      "id": "GEN-15",
+      "category": "General school information",
+      "question": "What is the school code?",
+      "variations": [
+        "CBSE school code of DPS Hapur",
+        "School code number"
+      ],
+      "keywords": [
+        "school code",
+        "cbse code",
+        "code"
+      ],
+      "answer": "[Verify with Office] The official CBSE school code is not stored in this sample knowledge base. Please check the Mandatory Public Disclosure page or contact the school office."
+    },
+    {
+      "id": "ADM-01",
+      "category": "Admission information",
+      "question": "How can I get admission to DPS Hapur?",
+      "variations": [
+        "Admission process at DPS Hapur",
+        "How to apply for admission?"
+      ],
+      "keywords": [
+        "admission",
+        "process",
+        "apply",
+        "how to get"
+      ],
+      "answer": "[Sample Info] Admission generally involves submitting a registration/admission form, completing the interaction or assessment round (as applicable), submitting required documents for verification, and paying the admission fee. Please confirm exact steps with the Admission Office."
+    },
+    {
+      "id": "ADM-02",
+      "category": "Admission information",
+      "question": "When do admissions open?",
+      "variations": [
+        "Admission opening dates",
+        "When does registration start?"
+      ],
+      "keywords": [
+        "when",
+        "open",
+        "admission dates",
+        "registration"
+      ],
+      "answer": "[Sample Info] Admissions for a new academic session typically open before the session starts in April (often around November–February). Please contact the DPS Hapur Admission Office for current dates."
+    },
+    {
+      "id": "ADM-03",
+      "category": "Admission information",
+      "question": "Is admission open for the current session?",
+      "variations": [
+        "Are admissions currently open?",
+        "Seats open right now?"
+      ],
+      "keywords": [
+        "current session",
+        "open now",
+        "available",
+        "admissions open"
+      ],
+      "answer": "[Verify with Office] Current session seat availability changes frequently. Please contact the DPS Hapur Admission Office or check the official notice board to confirm whether admissions are currently open."
+    },
+    {
+      "id": "ADM-04",
+      "category": "Admission information",
+      "question": "How can I obtain an admission form?",
+      "variations": [
+        "Where to get admission form?",
+        "Collect registration form"
+      ],
+      "keywords": [
+        "obtain",
+        "admission form",
+        "registration form",
+        "collect"
+      ],
+      "answer": "[Sample Info] Admission/registration forms can be obtained from the School Admission Office during working hours or via the official school website (if online registration is active)."
+    },
+    {
+      "id": "ADM-05",
+      "category": "Admission information",
+      "question": "Can I apply for admission online?",
+      "variations": [
+        "Online admission registration",
+        "Is online form available?"
+      ],
+      "keywords": [
+        "online",
+        "apply online",
+        "online admission",
+        "portal"
+      ],
+      "answer": "[Verify with Office] Please check the official DPS Hapur website to see if online registration is currently enabled, or visit the Admission Office for offline registration."
+    },
+    {
+      "id": "ADM-06",
+      "category": "Admission information",
+      "question": "What documents are required for admission?",
+      "variations": [
+        "Documents needed for admission",
+        "Admission checklist"
+      ],
+      "keywords": [
+        "documents",
+        "required",
+        "birth certificate",
+        "tc",
+        "photos"
+      ],
+      "answer": "[Sample Info] Commonly required documents include the Birth Certificate, Transfer Certificate (TC) from the previous school (where applicable), previous academic report card, passport-size photographs, and parent ID/address proof. Confirm the exact list with the Admission Office."
+    },
+    {
+      "id": "ADM-07",
+      "category": "Admission information",
+      "question": "Is there an entrance examination?",
+      "variations": [
+        "Admission test requirement",
+        "Do students give an entrance test?"
+      ],
+      "keywords": [
+        "entrance",
+        "examination",
+        "test",
+        "admission test"
+      ],
+      "answer": "[Sample Info] For higher classes, schools typically conduct an aptitude/readiness assessment in core subjects such as English, Mathematics, and Science. Please verify the exact rule for your target class with the Admission Office."
+    },
+    {
+      "id": "ADM-08",
+      "category": "Admission information",
+      "question": "Is there an interaction round for admission?",
+      "variations": [
+        "Parent-child interaction for admission",
+        "Interview for admission"
+      ],
+      "keywords": [
+        "interaction",
+        "round",
+        "interview",
+        "parents"
+      ],
+      "answer": "[Sample Info] Pre-Primary and early primary admissions typically include an informal parent-child interaction rather than a written exam. Confirm exact guidelines with the Admission Office."
+    },
+    {
+      "id": "ADM-09",
+      "category": "Admission information",
+      "question": "What is the admission procedure for Class 1?",
+      "variations": [
+        "Class 1 admission rules",
+        "How to apply for Class I?"
+      ],
+      "keywords": [
+        "class 1",
+        "class i",
+        "procedure",
+        "age limit"
+      ],
+      "answer": "[Sample Info] Class 1 admission requires meeting the minimum age criteria, submitting the registration form and birth certificate, attending an interaction/assessment as notified, and completing fee formalities upon selection."
+    },
+    {
+      "id": "ADM-10",
+      "category": "Admission information",
+      "question": "How can I get admission in Class 11?",
+      "variations": [
+        "Class XI stream admission",
+        "Admission to Class 11"
+      ],
+      "keywords": [
+        "class 11",
+        "class xi",
+        "stream",
+        "board marks"
+      ],
+      "answer": "[Sample Info] Class 11 admission is typically based on Class 10 performance/pre-board or board marks, stream eligibility criteria (Science, Commerce, Humanities), and seat availability. Please contact the Admission Office for exact cut-offs."
+    },
+    {
+      "id": "ADM-11",
+      "category": "Admission information",
+      "question": "Are admissions available in Class 9?",
+      "variations": [
+        "Class IX admission",
+        "Can I take admission in Class 9?"
+      ],
+      "keywords": [
+        "class 9",
+        "class ix",
+        "available",
+        "admission"
+      ],
+      "answer": "[Verify with Office] Admissions to Class 9 depend on seat availability and meeting assessment and CBSE transfer requirements. Please check with the Admission Office."
+    },
+    {
+      "id": "ADM-12",
+      "category": "Admission information",
+      "question": "Is admission subject to seat availability?",
+      "variations": [
+        "Seat availability rule",
+        "Does admission depend on seats?"
+      ],
+      "keywords": [
+        "seat",
+        "availability",
+        "vacancies",
+        "subject to"
+      ],
+      "answer": "Yes, admissions in any class are subject to seat availability and fulfilling the school's admission criteria."
+    },
+    {
+      "id": "ADM-13",
+      "category": "Admission information",
+      "question": "How can I check my admission status?",
+      "variations": [
+        "Track admission result",
+        "Admission confirmation status"
+      ],
+      "keywords": [
+        "check",
+        "admission status",
+        "result",
+        "selected"
+      ],
+      "answer": "[Verify with Office] Admission status is typically communicated by phone/email/SMS from the Admission Office or displayed on the school notice board/portal. Please contact the Admission Office with your registration number."
+    },
+    {
+      "id": "ADM-14",
+      "category": "Admission information",
+      "question": "Whom should I contact regarding admission?",
+      "variations": [
+        "Admission helpline",
+        "Admission office contact"
+      ],
+      "keywords": [
+        "contact",
+        "whom",
+        "admission office",
+        "enquiry"
+      ],
+      "answer": "[Verify with Office] Please contact the DPS Hapur Admission Counsellor / Admission Office at the school campus (Delhi Road, Preet Vihar, Hapur) during office hours."
+    },
+    {
+      "id": "ADM-15",
+      "category": "Admission information",
+      "question": "Can students transfer from another school?",
+      "variations": [
+        "Mid-session transfer admission",
+        "Transfer from another CBSE school"
+      ],
+      "keywords": [
+        "transfer",
+        "another school",
+        "tc",
+        "migration"
+      ],
+      "answer": "[Sample Info] Yes, students can apply for transfer from another recognized school subject to seat availability and submission of a valid Transfer Certificate (TC) and previous report card."
+    },
+    {
+      "id": "TIM-01",
+      "category": "School timings and working hours",
+      "question": "What are the regular school timings?",
+      "variations": [
+        "Daily school schedule",
+        "Regular school hours"
+      ],
+      "keywords": [
+        "regular",
+        "school timings",
+        "hours",
+        "schedule"
+      ],
+      "answer": "[Sample Info] Sample regular school timings are around 8:00 AM to 2:00 PM (with shorter hours for Balvatika). Please confirm the exact current bell timings from the DPS Hapur office or almanac."
+    },
+    {
+      "id": "TIM-02",
+      "category": "School timings and working hours",
+      "question": "At what time does school start?",
+      "variations": [
+        "School opening time",
+        "Morning start time"
+      ],
+      "keywords": [
+        "start",
+        "open",
+        "morning",
+        "time"
+      ],
+      "answer": "[Sample Info] School typically starts around 8:00 AM in summer and 8:30 AM in winter. Please verify the exact arrival time with the school office."
+    },
+    {
+      "id": "TIM-03",
+      "category": "School timings and working hours",
+      "question": "At what time does school end?",
+      "variations": [
+        "School closing time",
+        "Dispersal time"
+      ],
+      "keywords": [
+        "end",
+        "close",
+        "dispersal",
+        "chhutti"
+      ],
+      "answer": "[Sample Info] Regular dispersal is typically around 2:00 PM for senior classes and earlier for Balvatika. Please check the official circular for exact wing-wise dispersal times."
+    },
+    {
+      "id": "TIM-04",
+      "category": "School timings and working hours",
+      "question": "What are the timings for Balvatika students?",
+      "variations": [
+        "Pre-primary timings",
+        "Balvatika school hours"
+      ],
+      "keywords": [
+        "balvatika",
+        "pre-primary",
+        "nursery",
+        "kg",
+        "timings"
+      ],
+      "answer": "[Sample Info] Balvatika students usually have shorter half-day hours (e.g., around 8:30 AM to 12:30 PM). Please confirm exact Balvatika timings with the Junior Wing / school office."
+    },
+    {
+      "id": "TIM-05",
+      "category": "School timings and working hours",
+      "question": "What are the timings for Classes III to XII?",
+      "variations": [
+        "Senior and middle wing timings",
+        "Class 3 to 12 school hours"
+      ],
+      "keywords": [
+        "classes iii to xii",
+        "class 3",
+        "class 12",
+        "timings"
+      ],
+      "answer": "[Sample Info] Classes III to XII generally follow full-day school timings (e.g., around 8:00 AM to 2:00 PM, subject to seasonal circulars). Please confirm exact hours from the school almanac."
+    },
+    {
+      "id": "TIM-06",
+      "category": "School timings and working hours",
+      "question": "What are the school office timings?",
+      "variations": [
+        "Admin office hours",
+        "When is the school office open?"
+      ],
+      "keywords": [
+        "office timings",
+        "admin",
+        "working hours"
+      ],
+      "answer": "[Sample Info] The school administrative office is generally open on working days from around 8:30 AM to 2:30 PM. Please verify before visiting."
+    },
+    {
+      "id": "TIM-07",
+      "category": "School timings and working hours",
+      "question": "What time should students reach school?",
+      "variations": [
+        "Reporting time for students",
+        "Gate closing time"
+      ],
+      "keywords": [
+        "reach",
+        "reporting time",
+        "arrive",
+        "late"
+      ],
+      "answer": "[Sample Info] Students are expected to reach the school campus at least 10–15 minutes before the morning assembly bell."
+    },
+    {
+      "id": "TIM-08",
+      "category": "School timings and working hours",
+      "question": "Are summer and winter timings different?",
+      "variations": [
+        "Seasonal change in school timings",
+        "Summer vs winter hours"
+      ],
+      "keywords": [
+        "summer",
+        "winter",
+        "different",
+        "seasonal"
+      ],
+      "answer": "[Sample Info] Yes, schools in Uttar Pradesh generally follow slightly earlier timings in summer and slightly later timings in winter, as notified via official school circulars."
+    },
+    {
+      "id": "TIM-09",
+      "category": "School timings and working hours",
+      "question": "Does the school have different timings during winter?",
+      "variations": [
+        "Winter school hours",
+        "Winter timing change"
+      ],
+      "keywords": [
+        "winter",
+        "cold",
+        "timings",
+        "december",
+        "january"
+      ],
+      "answer": "[Sample Info] Yes, during winter months (or District Magistrate cold-wave orders), school start timings are adjusted later via official parent circulars."
+    },
+    {
+      "id": "TIM-10",
+      "category": "School timings and working hours",
+      "question": "When can parents meet the Principal?",
+      "variations": [
+        "Principal visiting hours",
+        "Appointment with Principal"
+      ],
+      "keywords": [
+        "meet",
+        "principal",
+        "visiting hours",
+        "appointment"
+      ],
+      "answer": "[Sample Info] Parents can meet the Principal during designated parent visiting hours by booking a prior appointment through the school reception."
+    },
+    {
+      "id": "TIM-11",
+      "category": "School timings and working hours",
+      "question": "When can parents meet teachers?",
+      "variations": [
+        "Parent teacher meeting hours",
+        "Meeting class teacher"
+      ],
+      "keywords": [
+        "meet",
+        "teachers",
+        "ptm",
+        "appointment"
+      ],
+      "answer": "[Sample Info] Parents meet teachers regularly during scheduled Parent-Teacher Meetings (PTMs) or by taking a prior appointment through the school almanac/reception during non-teaching hours."
+    },
+    {
+      "id": "TIM-12",
+      "category": "School timings and working hours",
+      "question": "What are the reception timings?",
+      "variations": [
+        "Front desk hours",
+        "School reception working hours"
+      ],
+      "keywords": [
+        "reception",
+        "front desk",
+        "timings",
+        "hours"
+      ],
+      "answer": "[Sample Info] The school reception desk is generally open during working school hours (around 8:30 AM to 2:30 PM on working days)."
+    },
+    {
+      "id": "TIM-13",
+      "category": "School timings and working hours",
+      "question": "Is the school open on Saturdays?",
+      "variations": [
+        "Saturday working or holiday?",
+        "Are classes held on Saturday?"
+      ],
+      "keywords": [
+        "saturday",
+        "open",
+        "holiday",
+        "working"
+      ],
+      "answer": "[Sample Info] Second Saturdays are typically holidays while selected Saturdays may be working or reserved for activities/PTMs depending on the academic calendar. Please check the school calendar."
+    },
+    {
+      "id": "FEE-01",
+      "category": "Fee structure and payment",
+      "question": "What is the fee structure of DPS Hapur?",
+      "variations": [
+        "DPS Hapur fees",
+        "Complete fee details"
+      ],
+      "keywords": [
+        "fee structure",
+        "fees",
+        "tuition",
+        "charges"
+      ],
+      "answer": "[Verify with Office] Official class-wise fee figures for DPS Hapur are not stored in this offline sample file. Please obtain the current fee structure from the DPS Hapur Accounts Office or official website."
+    },
+    {
+      "id": "FEE-02",
+      "category": "Fee structure and payment",
+      "question": "What is the admission fee?",
+      "variations": [
+        "One-time admission charges",
+        "Registration and admission fee"
+      ],
+      "keywords": [
+        "admission fee",
+        "registration fee",
+        "charges"
+      ],
+      "answer": "[Verify with Office] Exact admission and registration fee amounts vary by session and class. Please contact the DPS Hapur Admission/Accounts Office for current fee details."
+    },
+    {
+      "id": "FEE-03",
+      "category": "Fee structure and payment",
+      "question": "What is the monthly tuition fee?",
+      "variations": [
+        "Monthly fee amount",
+        "Tuition fee per month"
+      ],
+      "keywords": [
+        "monthly",
+        "tuition fee",
+        "fee amount"
+      ],
+      "answer": "[Verify with Office] Current class-wise monthly tuition fees are published by the DPS Hapur Accounts Department. Please contact the school office or check the official website."
+    },
+    {
+      "id": "FEE-04",
+      "category": "Fee structure and payment",
+      "question": "Is the school fee paid monthly or quarterly?",
+      "variations": [
+        "Fee payment frequency",
+        "Quarterly or monthly fees?"
+      ],
+      "keywords": [
+        "monthly",
+        "quarterly",
+        "frequency",
+        "installment"
+      ],
+      "answer": "[Sample Info] Many CBSE schools collect fees on a quarterly schedule (every 3 months). Please confirm the exact billing cycle with the DPS Hapur Accounts Office."
+    },
+    {
+      "id": "FEE-05",
+      "category": "Fee structure and payment",
+      "question": "How can I pay school fees online?",
+      "variations": [
+        "Online fee payment steps",
+        "Pay fees via portal"
+      ],
+      "keywords": [
+        "pay",
+        "online",
+        "fee portal",
+        "payment"
+      ],
+      "answer": "[Sample Info] Fees can usually be paid online via the school's official parent/fee portal using Net Banking, Debit/Credit Card, or UPI. Please check the official DPS Hapur website for the portal link."
+    },
+    {
+      "id": "FEE-06",
+      "category": "Fee structure and payment",
+      "question": "Does the school accept UPI payments?",
+      "variations": [
+        "Can I pay fees via UPI?",
+        "Google Pay or PhonePe for fees"
+      ],
+      "keywords": [
+        "upi",
+        "accept",
+        "online payment",
+        "gpay",
+        "phonepe"
+      ],
+      "answer": "[Verify with Office] Online fee gateways normally support UPI alongside Net Banking and cards. Please confirm active payment modes on the school fee portal or with the Accounts Office."
+    },
+    {
+      "id": "FEE-07",
+      "category": "Fee structure and payment",
+      "question": "Can fees be paid through a cheque?",
+      "variations": [
+        "Cheque payment for fees",
+        "Demand draft fee payment"
+      ],
+      "keywords": [
+        "cheque",
+        "demand draft",
+        "offline",
+        "counter"
+      ],
+      "answer": "[Sample Info] Offline fee payments by crossed cheque or demand draft (drawn in favour of the school) are typically accepted at the Accounts Counter. Confirm exact payee details with the Accounts Office."
+    },
+    {
+      "id": "FEE-08",
+      "category": "Fee structure and payment",
+      "question": "What is the last date for fee submission?",
+      "variations": [
+        "Fee due date",
+        "Deadline to submit fees"
+      ],
+      "keywords": [
+        "last date",
+        "due date",
+        "deadline",
+        "submission"
+      ],
+      "answer": "[Verify with Office] Fee due dates are specified in the student fee booklet/portal circular for each quarter or month. Please check your fee slip or contact the Accounts Office."
+    },
+    {
+      "id": "FEE-09",
+      "category": "Fee structure and payment",
+      "question": "Is there a late fee fine?",
+      "variations": [
+        "Penalty for late fee payment",
+        "Late fee charges"
+      ],
+      "keywords": [
+        "late fee",
+        "fine",
+        "penalty",
+        "delay"
+      ],
+      "answer": "[Sample Info] A nominal late fee fine normally applies if fees are paid after the due date. Please verify the exact late-fee policy with the DPS Hapur Accounts Office."
+    },
+    {
+      "id": "FEE-10",
+      "category": "Fee structure and payment",
+      "question": "How can I download a fee receipt?",
+      "variations": [
+        "Download online fee receipt",
+        "Get fee payment slip"
+      ],
+      "keywords": [
+        "download",
+        "fee receipt",
+        "slip",
+        "portal"
+      ],
+      "answer": "[Sample Info] Fee receipts for online payments can generally be downloaded directly from the parent fee portal under the payment history section."
+    },
+    {
+      "id": "FEE-11",
+      "category": "Fee structure and payment",
+      "question": "How can I get a duplicate fee receipt?",
+      "variations": [
+        "Lost fee receipt",
+        "Reissue fee receipt"
+      ],
+      "keywords": [
+        "duplicate",
+        "fee receipt",
+        "lost",
+        "accounts"
+      ],
+      "answer": "[Sample Info] You can download past receipts from the parent portal or submit a written request at the School Accounts Counter during office hours for a duplicate receipt."
+    },
+    {
+      "id": "FEE-12",
+      "category": "Fee structure and payment",
+      "question": "Is there a sibling fee concession?",
+      "variations": [
+        "Sibling discount on fees",
+        "Concession for two children"
+      ],
+      "keywords": [
+        "sibling",
+        "concession",
+        "discount",
+        "waiver"
+      ],
+      "answer": "[Verify with Office] Please contact the DPS Hapur Accounts or Admission Office to confirm current rules regarding sibling concessions or scholarships."
+    },
+    {
+      "id": "FEE-13",
+      "category": "Fee structure and payment",
+      "question": "Whom should I contact for fee-related queries?",
+      "variations": [
+        "Accounts office contact",
+        "Fee department help"
+      ],
+      "keywords": [
+        "contact",
+        "fee queries",
+        "accounts",
+        "department"
+      ],
+      "answer": "[Verify with Office] For all fee-related questions, please contact the DPS Hapur Accounts Department at the school office during working hours."
+    },
+    {
+      "id": "FAC-01",
+      "category": "School facilities",
+      "question": "What facilities are available at DPS Hapur?",
+      "variations": [
+        "Campus facilities",
+        "Amenities at DPS Hapur"
+      ],
+      "keywords": [
+        "facilities",
+        "campus",
+        "amenities",
+        "labs",
+        "libraries"
+      ],
+      "answer": "DPS Hapur features Physics, Chemistry, Biology, Mathematics, Computer Science, and Language labs, an Atal Tinkering Lab, three wing-wise libraries, clubs, and multiple indoor and outdoor sports facilities."
+    },
+    {
+      "id": "FAC-02",
+      "category": "School facilities",
+      "question": "Does the school have smart classrooms?",
+      "variations": [
+        "Digital smart boards in classrooms",
+        "Audio-visual classrooms"
+      ],
+      "keywords": [
+        "smart classrooms",
+        "smart board",
+        "digital",
+        "audio visual"
+      ],
+      "answer": "[Verify with Office] Modern classrooms commonly use digital/smart teaching aids. Please confirm classroom smart-board availability with the school office."
+    },
+    {
+      "id": "FAC-03",
+      "category": "School facilities",
+      "question": "Does the school have a computer laboratory?",
+      "variations": [
+        "Computer lab at DPS Hapur",
+        "CS lab"
+      ],
+      "keywords": [
+        "computer",
+        "laboratory",
+        "lab",
+        "computer science"
+      ],
+      "answer": "Yes, DPS Hapur has a dedicated Computer Science laboratory."
+    },
+    {
+      "id": "FAC-04",
+      "category": "School facilities",
+      "question": "Is there a Physics laboratory?",
+      "variations": [
+        "Physics lab facility",
+        "Practical lab for Physics"
+      ],
+      "keywords": [
+        "physics",
+        "laboratory",
+        "lab"
+      ],
+      "answer": "Yes, DPS Hapur has a dedicated Physics laboratory."
+    },
+    {
+      "id": "FAC-05",
+      "category": "School facilities",
+      "question": "Is there a Chemistry laboratory?",
+      "variations": [
+        "Chemistry lab facility",
+        "Practical lab for Chemistry"
+      ],
+      "keywords": [
+        "chemistry",
+        "laboratory",
+        "lab"
+      ],
+      "answer": "Yes, DPS Hapur has a dedicated Chemistry laboratory."
+    },
+    {
+      "id": "FAC-06",
+      "category": "School facilities",
+      "question": "Is there a Biology laboratory?",
+      "variations": [
+        "Biology lab facility",
+        "Bio lab at DPS Hapur"
+      ],
+      "keywords": [
+        "biology",
+        "laboratory",
+        "lab"
+      ],
+      "answer": "Yes, DPS Hapur has a dedicated Biology laboratory."
+    },
+    {
+      "id": "FAC-07",
+      "category": "School facilities",
+      "question": "Does the school have a Mathematics laboratory?",
+      "variations": [
+        "Maths lab at DPS Hapur",
+        "Math lab"
+      ],
+      "keywords": [
+        "mathematics",
+        "maths",
+        "laboratory",
+        "lab"
+      ],
+      "answer": "Yes, DPS Hapur has a dedicated Mathematics laboratory."
+    },
+    {
+      "id": "FAC-08",
+      "category": "School facilities",
+      "question": "Does the school have an Atal Tinkering Lab?",
+      "variations": [
+        "ATL lab at DPS Hapur",
+        "Innovation lab"
+      ],
+      "keywords": [
+        "atal tinkering lab",
+        "atl",
+        "stem",
+        "innovation"
+      ],
+      "answer": "Yes! DPS Hapur has an Atal Tinkering Lab that encourages curiosity, creativity, and innovation through hands-on STEM activities."
+    },
+    {
+      "id": "FAC-09",
+      "category": "School facilities",
+      "question": "How many libraries does the school have?",
+      "variations": [
+        "School library details",
+        "Libraries at DPS Hapur"
+      ],
+      "keywords": [
+        "libraries",
+        "library",
+        "how many",
+        "books"
+      ],
+      "answer": "DPS Hapur has three libraries serving its Junior, Middle, and Senior wings."
+    },
+    {
+      "id": "FAC-10",
+      "category": "School facilities",
+      "question": "Does the school have an auditorium?",
+      "variations": [
+        "Auditorium hall at DPS Hapur",
+        "Indoor event hall"
+      ],
+      "keywords": [
+        "auditorium",
+        "hall",
+        "stage",
+        "events"
+      ],
+      "answer": "[Verify with Office] Please verify details about the school auditorium or multipurpose hall directly with the DPS Hapur office or official website."
+    },
+    {
+      "id": "FAC-11",
+      "category": "School facilities",
+      "question": "Is there an open-air theatre?",
+      "variations": [
+        "Amphitheatre at school",
+        "Open air stage"
+      ],
+      "keywords": [
+        "open-air theatre",
+        "amphitheatre",
+        "oat",
+        "theatre"
+      ],
+      "answer": "[Verify with Office] Please verify whether an open-air theatre / amphitheatre is available on campus by contacting the school office."
+    },
+    {
+      "id": "FAC-12",
+      "category": "School facilities",
+      "question": "Does the school have a medical room?",
+      "variations": [
+        "Infirmary and first aid",
+        "School clinic or nurse"
+      ],
+      "keywords": [
+        "medical room",
+        "infirmary",
+        "first aid",
+        "nurse",
+        "doctor"
+      ],
+      "answer": "[Sample Info] Schools maintain a medical room/infirmary for first aid and basic student health care during school hours. Please confirm specific medical staff hours with the school office."
+    },
+    {
+      "id": "FAC-13",
+      "category": "School facilities",
+      "question": "Is drinking water available?",
+      "variations": [
+        "Filtered drinking water on campus",
+        "RO water facility"
+      ],
+      "keywords": [
+        "drinking water",
+        "water",
+        "ro",
+        "clean water"
+      ],
+      "answer": "[Sample Info] Yes, clean filtered drinking water stations are provided across the school campus for students and staff."
+    },
+    {
+      "id": "FAC-14",
+      "category": "School facilities",
+      "question": "Does the school have CCTV surveillance?",
+      "variations": [
+        "CCTV cameras for campus safety",
+        "Security cameras in school"
+      ],
+      "keywords": [
+        "cctv",
+        "surveillance",
+        "cameras",
+        "security",
+        "safety"
+      ],
+      "answer": "[Sample Info] Yes, campus security typically includes CCTV surveillance and supervised entry/exit gates. Confirm exact coverage details with the school administration."
+    },
+    {
+      "id": "TRN-01",
+      "category": "Transport facilities",
+      "question": "Does DPS Hapur provide transportation?",
+      "variations": [
+        "School transport service",
+        "Is transport provided?"
+      ],
+      "keywords": [
+        "transportation",
+        "transport",
+        "bus",
+        "commute"
+      ],
+      "answer": "[Sample Info] Yes, school bus transportation is generally available for students across nearby routes. Please confirm route coverage and availability with the Transport Office."
+    },
+    {
+      "id": "TRN-02",
+      "category": "Transport facilities",
+      "question": "Are school buses available?",
+      "variations": [
+        "Bus facility for students",
+        "Does school have buses?"
+      ],
+      "keywords": [
+        "buses",
+        "school bus",
+        "available",
+        "transport"
+      ],
+      "answer": "[Sample Info] Yes, school buses operate on designated routes. Please contact the DPS Hapur Transport Desk for current stops and seats."
+    },
+    {
+      "id": "TRN-03",
+      "category": "Transport facilities",
+      "question": "Which areas are covered by school buses?",
+      "variations": [
+        "Bus route coverage areas",
+        "Where do school buses go?"
+      ],
+      "keywords": [
+        "areas",
+        "covered",
+        "bus routes",
+        "locations",
+        "stops"
+      ],
+      "answer": "[Verify with Office] Exact bus routes and pick-up/drop-off points in Hapur and nearby areas are maintained by the Transport Department. Please contact the school office for the latest route chart."
+    },
+    {
+      "id": "TRN-04",
+      "category": "Transport facilities",
+      "question": "How can I check the bus routes?",
+      "variations": [
+        "See bus stops and timings",
+        "Bus route list"
+      ],
+      "keywords": [
+        "check",
+        "bus routes",
+        "schedule",
+        "stops"
+      ],
+      "answer": "[Verify with Office] You can check the official bus route list and stop timings at the School Transport Desk or on the parent portal/circulars."
+    },
+    {
+      "id": "TRN-05",
+      "category": "Transport facilities",
+      "question": "How can I apply for school transport?",
+      "variations": [
+        "Transport registration form",
+        "Opt for school bus"
+      ],
+      "keywords": [
+        "apply",
+        "transport",
+        "bus form",
+        "register"
+      ],
+      "answer": "[Sample Info] Parents can apply for the bus facility by filling out the Transport Request Form at the school office and submitting applicable quarterly transport fees."
+    },
+    {
+      "id": "TRN-06",
+      "category": "Transport facilities",
+      "question": "Is GPS tracking available in school buses?",
+      "variations": [
+        "Bus live tracking",
+        "CCTV and GPS in buses"
+      ],
+      "keywords": [
+        "gps",
+        "tracking",
+        "bus safety",
+        "location"
+      ],
+      "answer": "[Verify with Office] Please confirm with the DPS Hapur Transport Office whether GPS tracking and attendant facilities are active on your specific bus route."
+    },
+    {
+      "id": "TRN-07",
+      "category": "Transport facilities",
+      "question": "Whom should I contact regarding transport?",
+      "variations": [
+        "Transport in-charge contact",
+        "Bus helpline"
+      ],
+      "keywords": [
+        "contact",
+        "whom",
+        "transport",
+        "incharge"
+      ],
+      "answer": "[Verify with Office] For transport queries, please contact the Transport In-charge through the DPS Hapur reception/office."
+    },
+    {
+      "id": "TRN-08",
+      "category": "Transport facilities",
+      "question": "What should I do if the school bus is late?",
+      "variations": [
+        "Bus delayed what to do?",
+        "Check late bus status"
+      ],
+      "keywords": [
+        "bus",
+        "late",
+        "delay",
+        "wait"
+      ],
+      "answer": "[Sample Info] If a bus is delayed beyond 10–15 minutes, parents should call the bus conductor/route helpline or contact the School Transport Desk for live status."
+    },
+    {
+      "id": "TRN-09",
+      "category": "Transport facilities",
+      "question": "Can students change their bus routes?",
+      "variations": [
+        "Change bus stop or route",
+        "Update pickup address"
+      ],
+      "keywords": [
+        "change",
+        "bus route",
+        "stop",
+        "address"
+      ],
+      "answer": "[Sample Info] Yes, route or stop changes usually require a written application from parents submitted to the Transport Office in advance, subject to seat availability on the requested route."
+    },
+    {
+      "id": "TRN-10",
+      "category": "Transport facilities",
+      "question": "Is transport compulsory for students?",
+      "variations": [
+        "Can parents drop students themselves?",
+        "Is school bus mandatory?"
+      ],
+      "keywords": [
+        "compulsory",
+        "mandatory",
+        "private",
+        "drop"
+      ],
+      "answer": "[Sample Info] No, school transport is optional; parents may arrange private drop-off and pick-up following campus gate and ID-card rules."
+    },
+    {
+      "id": "ACA-01",
+      "category": "Academics and curriculum",
+      "question": "Which educational board does DPS Hapur follow?",
+      "variations": [
+        "Education board of DPS Hapur",
+        "CBSE or ICSE?"
+      ],
+      "keywords": [
+        "board",
+        "cbse",
+        "educational board"
+      ],
+      "answer": "DPS Hapur follows the CBSE (Central Board of Secondary Education) curriculum framework."
+    },
+    {
+      "id": "ACA-02",
+      "category": "Academics and curriculum",
+      "question": "Does the school follow the CBSE curriculum?",
+      "variations": [
+        "Is NCERT syllabus followed?",
+        "CBSE pattern"
+      ],
+      "keywords": [
+        "cbse",
+        "curriculum",
+        "ncert",
+        "syllabus"
+      ],
+      "answer": "Yes, the school follows the CBSE/NCERT curriculum framework."
+    },
+    {
+      "id": "ACA-03",
+      "category": "Academics and curriculum",
+      "question": "Which classes are offered at the school?",
+      "variations": [
+        "Class range at DPS Hapur",
+        "Grades taught"
+      ],
+      "keywords": [
+        "classes",
+        "offered",
+        "balvatika",
+        "class xii",
+        "grades"
+      ],
+      "answer": "DPS Hapur offers classes from Balvatika to Class XII."
+    },
+    {
+      "id": "ACA-04",
+      "category": "Academics and curriculum",
+      "question": "Which subjects are taught in primary classes?",
+      "variations": [
+        "Primary school subjects",
+        "Class 1 to 5 subjects"
+      ],
+      "keywords": [
+        "primary",
+        "subjects",
+        "taught",
+        "english",
+        "hindi",
+        "evs"
+      ],
+      "answer": "[Sample Info] Primary classes typically cover English, Hindi, Mathematics, Environmental Studies (EVS), Computer Basics, General Knowledge, Art & Craft, Music, and Physical Education."
+    },
+    {
+      "id": "ACA-05",
+      "category": "Academics and curriculum",
+      "question": "Which subjects are offered in middle school?",
+      "variations": [
+        "Middle wing subjects",
+        "Class 6 to 8 curriculum"
+      ],
+      "keywords": [
+        "middle school",
+        "subjects",
+        "class 6",
+        "class 8",
+        "science"
+      ],
+      "answer": "[Sample Info] Middle school (Classes VI–VIII) covers English, Hindi, a third language, Mathematics, Science, Social Science, Computer Science/Coding, and co-curricular subjects."
+    },
+    {
+      "id": "ACA-06",
+      "category": "Academics and curriculum",
+      "question": "Which streams are available in Class 11?",
+      "variations": [
+        "Class 11 streams",
+        "Senior secondary options"
+      ],
+      "keywords": [
+        "streams",
+        "class 11",
+        "science",
+        "commerce",
+        "humanities"
+      ],
+      "answer": "[Sample Info] CBSE senior secondary schools typically offer Science, Commerce, and Humanities streams in Class 11. Please confirm exact subject combinations with the DPS Hapur office."
+    },
+    {
+      "id": "ACA-07",
+      "category": "Academics and curriculum",
+      "question": "Is Science stream available?",
+      "variations": [
+        "PCM and PCB in Class 11",
+        "Does school offer Science?"
+      ],
+      "keywords": [
+        "science stream",
+        "pcm",
+        "pcb",
+        "physics",
+        "chemistry",
+        "biology"
+      ],
+      "answer": "[Sample Info] Yes, DPS Hapur offers senior secondary education up to Class XII with dedicated Physics, Chemistry, Biology, Mathematics, and Computer Science labs. Confirm subject electives with the office."
+    },
+    {
+      "id": "ACA-08",
+      "category": "Academics and curriculum",
+      "question": "Is Commerce stream available?",
+      "variations": [
+        "Accountancy and Business Studies",
+        "Commerce in Class 11"
+      ],
+      "keywords": [
+        "commerce",
+        "stream",
+        "accountancy",
+        "business",
+        "economics"
+      ],
+      "answer": "[Verify with Office] Commerce (Accountancy, Business Studies, Economics) is standard in CBSE Class XI–XII. Please confirm exact optional subjects with the DPS Hapur academic office."
+    },
+    {
+      "id": "ACA-09",
+      "category": "Academics and curriculum",
+      "question": "Is Humanities stream available?",
+      "variations": [
+        "Arts stream in Class 11",
+        "Humanities subjects"
+      ],
+      "keywords": [
+        "humanities",
+        "arts",
+        "history",
+        "political science"
+      ],
+      "answer": "[Verify with Office] Please confirm the exact Humanities/Arts subject combinations offered in Class XI–XII with the DPS Hapur academic office."
+    },
+    {
+      "id": "ACA-10",
+      "category": "Academics and curriculum",
+      "question": "Does the school offer Artificial Intelligence?",
+      "variations": [
+        "AI subject in school",
+        "Is AI taught at DPS Hapur?"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "ai",
+        "skill subject",
+        "computer"
+      ],
+      "answer": "[Verify with Office] Please confirm with the school office which classes currently offer Artificial Intelligence as a CBSE skill/elective subject alongside Computer Science and Atal Tinkering Lab activities."
+    },
+    {
+      "id": "ACA-11",
+      "category": "Academics and curriculum",
+      "question": "Are coding and computer classes available?",
+      "variations": [
+        "Computer programming classes",
+        "Coding curriculum"
+      ],
+      "keywords": [
+        "coding",
+        "computer classes",
+        "programming",
+        "python"
+      ],
+      "answer": "Yes, DPS Hapur has a dedicated Computer Science laboratory and an Atal Tinkering Lab supporting computer and STEM learning."
+    },
+    {
+      "id": "ACA-12",
+      "category": "Academics and curriculum",
+      "question": "Does the school provide practical laboratory sessions?",
+      "variations": [
+        "Lab practicals for students",
+        "Hands-on science practicals"
+      ],
+      "keywords": [
+        "practical",
+        "laboratory",
+        "sessions",
+        "experiments"
+      ],
+      "answer": "Yes, students have practical sessions using the Physics, Chemistry, Biology, Mathematics, Computer Science, Language, and Atal Tinkering laboratories."
+    },
+    {
+      "id": "ACA-13",
+      "category": "Academics and curriculum",
+      "question": "What languages are taught?",
+      "variations": [
+        "Language subjects at school",
+        "Third language options"
+      ],
+      "keywords": [
+        "languages",
+        "english",
+        "hindi",
+        "sanskrit",
+        "language lab"
+      ],
+      "answer": "[Sample Info] English and Hindi are core languages, along with a third language option (such as Sanskrit or another CBSE-approved language) in middle classes, supported by a Language laboratory. Confirm exact third-language options with the office."
+    },
+    {
+      "id": "ACA-14",
+      "category": "Academics and curriculum",
+      "question": "Where can I find the academic syllabus?",
+      "variations": [
+        "Download class syllabus",
+        "Syllabus PDF"
+      ],
+      "keywords": [
+        "academic syllabus",
+        "syllabus",
+        "curriculum",
+        "find"
+      ],
+      "answer": "[Verify with Office] Class-wise syllabi are shared through the student almanac, parent portal, or official DPS Hapur website."
+    },
+    {
+      "id": "ADM-T-01",
+      "category": "Teachers and administration",
+      "question": "Who is the Principal of DPS Hapur?",
+      "variations": [
+        "Principal name",
+        "Current Principal of school"
+      ],
+      "keywords": [
+        "principal",
+        "head of school",
+        "name"
+      ],
+      "answer": "[Verify with Office] The current Principal's name is not stored in this offline sample file. Please check the official DPS Hapur website or contact the school reception."
+    },
+    {
+      "id": "ADM-T-02",
+      "category": "Teachers and administration",
+      "question": "Who is the Vice Principal?",
+      "variations": [
+        "Vice Principal name",
+        "Headmistress or Vice Principal"
+      ],
+      "keywords": [
+        "vice principal",
+        "headmistress",
+        "name"
+      ],
+      "answer": "[Verify with Office] The current Vice Principal's name is not stored in this offline sample file. Please check the official DPS Hapur website or contact the school office."
+    },
+    {
+      "id": "ADM-T-03",
+      "category": "Teachers and administration",
+      "question": "How can I contact the school administration?",
+      "variations": [
+        "Reach school admin",
+        "Administration contact details"
+      ],
+      "keywords": [
+        "contact",
+        "administration",
+        "office",
+        "admin"
+      ],
+      "answer": "[Verify with Office] You can contact the school administration by visiting the school office at Delhi Road, Preet Vihar, Hapur during working hours or via the official phone/email listed on the school website."
+    },
+    {
+      "id": "ADM-T-04",
+      "category": "Teachers and administration",
+      "question": "How can parents meet the Principal?",
+      "variations": [
+        "Schedule Principal meeting",
+        "Principal appointment"
+      ],
+      "keywords": [
+        "parents",
+        "meet",
+        "principal",
+        "appointment"
+      ],
+      "answer": "[Sample Info] Parents can request an appointment with the Principal through the school reception desk or official email during visiting hours."
+    },
+    {
+      "id": "ADM-T-05",
+      "category": "Teachers and administration",
+      "question": "How can I contact a class teacher?",
+      "variations": [
+        "Message class teacher",
+        "Speak to teacher"
+      ],
+      "keywords": [
+        "contact",
+        "class teacher",
+        "almanac",
+        "ptm"
+      ],
+      "answer": "[Sample Info] Parents can write a note in the student's school almanac/diary, message via the official parent communication portal (if active), or meet the teacher during PTMs."
+    },
+    {
+      "id": "ADM-T-06",
+      "category": "Teachers and administration",
+      "question": "Where can I find the list of teachers?",
+      "variations": [
+        "Faculty list of DPS Hapur",
+        "Staff directory"
+      ],
+      "keywords": [
+        "list of teachers",
+        "faculty",
+        "staff",
+        "directory"
+      ],
+      "answer": "[Verify with Office] The faculty and staff directory is available on the official DPS Hapur website (or Mandatory Public Disclosure section) or through the school office."
+    },
+    {
+      "id": "ADM-T-07",
+      "category": "Teachers and administration",
+      "question": "How can I submit a complaint?",
+      "variations": [
+        "Grievance redressal process",
+        "Report an issue to school"
+      ],
+      "keywords": [
+        "complaint",
+        "grievance",
+        "feedback",
+        "submit"
+      ],
+      "answer": "[Sample Info] Concerns or complaints can be submitted in writing to the respective Wing Coordinator, Vice Principal, or Principal via the school office or official email."
+    },
+    {
+      "id": "ADM-T-08",
+      "category": "Teachers and administration",
+      "question": "Whom should I contact for academic concerns?",
+      "variations": [
+        "Academic coordinator contact",
+        "Study related issues"
+      ],
+      "keywords": [
+        "academic",
+        "concerns",
+        "coordinator",
+        "class teacher"
+      ],
+      "answer": "[Sample Info] For academic concerns, start by speaking with the Class Teacher or Subject Teacher; if further support is needed, contact the Wing Coordinator or Principal."
+    },
+    {
+      "id": "ADM-T-09",
+      "category": "Teachers and administration",
+      "question": "How can parents schedule a teacher meeting?",
+      "variations": [
+        "Book meeting with teacher",
+        "Teacher appointment"
+      ],
+      "keywords": [
+        "schedule",
+        "teacher meeting",
+        "appointment",
+        "ptm"
+      ],
+      "answer": "[Sample Info] Parents can schedule a meeting by sending a note in the student diary or requesting a time slot through the school reception."
+    },
+    {
+      "id": "ADM-T-10",
+      "category": "Teachers and administration",
+      "question": "Where can I find information about the school's management?",
+      "variations": [
+        "Managing committee details",
+        "About school governance"
+      ],
+      "keywords": [
+        "management",
+        "committee",
+        "governance",
+        "information"
+      ],
+      "answer": "[Verify with Office] Management and School Managing Committee details are published in the Mandatory Public Disclosure / About section on the official DPS Hapur website."
+    },
+    {
+      "id": "EXM-01",
+      "category": "Examinations and results",
+      "question": "What is the examination pattern?",
+      "variations": [
+        "CBSE exam pattern",
+        "How are exams structured?"
+      ],
+      "keywords": [
+        "examination pattern",
+        "exam",
+        "term",
+        "assessment"
+      ],
+      "answer": "[Sample Info] Under the standard CBSE pattern, the academic year includes Periodic/Unit Tests, internal assessments (notebooks/projects/practicals), Half-Yearly (Term 1), and Annual (Term 2) examinations."
+    },
+    {
+      "id": "EXM-02",
+      "category": "Examinations and results",
+      "question": "How many examinations are conducted in a year?",
+      "variations": [
+        "Number of exams per year",
+        "Annual exam schedule"
+      ],
+      "keywords": [
+        "how many",
+        "examinations",
+        "year",
+        "terms"
+      ],
+      "answer": "[Sample Info] Typically two major term examinations (Half-Yearly and Annual) are held alongside periodic unit tests across the year. Board classes also have Pre-Board exams."
+    },
+    {
+      "id": "EXM-03",
+      "category": "Examinations and results",
+      "question": "When are the half-yearly examinations held?",
+      "variations": [
+        "Term 1 exam month",
+        "Half yearly exam dates"
+      ],
+      "keywords": [
+        "half-yearly",
+        "term 1",
+        "when",
+        "september"
+      ],
+      "answer": "[Sample Info] Half-Yearly examinations are generally held around September–October. Check the official date sheet and academic calendar for exact dates."
+    },
+    {
+      "id": "EXM-04",
+      "category": "Examinations and results",
+      "question": "When are the annual examinations held?",
+      "variations": [
+        "Final exam dates",
+        "Term 2 annual exam month"
+      ],
+      "keywords": [
+        "annual",
+        "final",
+        "examinations",
+        "february",
+        "march"
+      ],
+      "answer": "[Sample Info] Annual examinations are typically conducted in February–March (while CBSE Board exams for Classes X and XII follow official CBSE schedules)."
+    },
+    {
+      "id": "EXM-05",
+      "category": "Examinations and results",
+      "question": "When are report cards distributed?",
+      "variations": [
+        "Result declaration date",
+        "Report card PTM"
+      ],
+      "keywords": [
+        "report cards",
+        "distributed",
+        "result",
+        "ptm"
+      ],
+      "answer": "[Sample Info] Report cards are generally distributed during scheduled Parent-Teacher Meetings (PTMs) a couple of weeks after each term examination."
+    },
+    {
+      "id": "EXM-06",
+      "category": "Examinations and results",
+      "question": "How can I check examination results?",
+      "variations": [
+        "View student results",
+        "Online or PTM result"
+      ],
+      "keywords": [
+        "check",
+        "results",
+        "report card",
+        "portal"
+      ],
+      "answer": "[Sample Info] Results are shared on Parent-Teacher Meeting days via printed report cards and/or on the official parent portal (if enabled)."
+    },
+    {
+      "id": "EXM-07",
+      "category": "Examinations and results",
+      "question": "Where can I find the examination syllabus?",
+      "variations": [
+        "Exam portion",
+        "Test syllabus PDF"
+      ],
+      "keywords": [
+        "examination syllabus",
+        "portion",
+        "chapters",
+        "find"
+      ],
+      "answer": "[Sample Info] Examination syllabi are distributed to students in advance via class teachers, circulars, or the school portal."
+    },
+    {
+      "id": "EXM-08",
+      "category": "Examinations and results",
+      "question": "Where can I find the date sheet?",
+      "variations": [
+        "Exam timetable",
+        "Download date sheet"
+      ],
+      "keywords": [
+        "date sheet",
+        "timetable",
+        "schedule",
+        "exam dates"
+      ],
+      "answer": "[Sample Info] Exam date sheets are published in advance on the school notice board, official website/portal, and sent as circulars to parents."
+    },
+    {
+      "id": "EXM-09",
+      "category": "Examinations and results",
+      "question": "What is the promotion policy?",
+      "variations": [
+        "Passing criteria",
+        "Rules to pass to next class"
+      ],
+      "keywords": [
+        "promotion policy",
+        "passing",
+        "marks",
+        "33%"
+      ],
+      "answer": "[Sample Info] Promotion follows CBSE guidelines, requiring students to meet minimum passing marks (typically 33%) and required attendance. Verify exact class-wise criteria with the Examination Department."
+    },
+    {
+      "id": "EXM-10",
+      "category": "Examinations and results",
+      "question": "What is the minimum attendance requirement?",
+      "variations": [
+        "Attendance percentage needed for exam",
+        "75% attendance rule"
+      ],
+      "keywords": [
+        "minimum attendance",
+        "75%",
+        "requirement",
+        "exam"
+      ],
+      "answer": "[Sample Info] As per standard CBSE norms, a minimum of 75% attendance is required during the academic session to appear in final/board examinations."
+    },
+    {
+      "id": "EXM-11",
+      "category": "Examinations and results",
+      "question": "What happens if a student misses an examination?",
+      "variations": [
+        "Absent in exam due to sickness",
+        "Medical leave during exam"
+      ],
+      "keywords": [
+        "misses",
+        "absent",
+        "sick",
+        "medical certificate",
+        "retest"
+      ],
+      "answer": "[Sample Info] If a student misses an exam due to illness or emergency, parents must inform the school immediately and submit a valid medical certificate/application. Any re-test or assessment decision rests with the school Examination Cell."
+    },
+    {
+      "id": "EXM-12",
+      "category": "Examinations and results",
+      "question": "When are pre-board examinations conducted?",
+      "variations": [
+        "Pre-board exam dates for Class 10 and 12",
+        "Pre-board schedule"
+      ],
+      "keywords": [
+        "pre-board",
+        "class 10",
+        "class 12",
+        "december",
+        "january"
+      ],
+      "answer": "[Sample Info] Pre-board examinations for Classes X and XII are generally conducted between December and January before CBSE Board exams. Check the school circular for exact dates."
+    },
+    {
+      "id": "EXM-13",
+      "category": "Examinations and results",
+      "question": "Does the school conduct periodic tests?",
+      "variations": [
+        "Weekly or unit tests",
+        "Periodic assessments"
+      ],
+      "keywords": [
+        "periodic tests",
+        "unit tests",
+        "assessments"
+      ],
+      "answer": "[Sample Info] Yes, schools following the CBSE pattern conduct regular Periodic/Unit Tests throughout each term to track student progress."
+    },
+    {
+      "id": "EXM-14",
+      "category": "Examinations and results",
+      "question": "How can I contact the examination department?",
+      "variations": [
+        "Exam cell contact",
+        "Examination query"
+      ],
+      "keywords": [
+        "contact",
+        "examination department",
+        "exam cell"
+      ],
+      "answer": "[Verify with Office] For examination-related queries, please contact the Examination Cell through the DPS Hapur school office or your Class Teacher."
+    },
+    {
+      "id": "RUL-01",
+      "category": "School rules and policies",
+      "question": "What is the school uniform?",
+      "variations": [
+        "DPS Hapur dress code",
+        "Student uniform details"
+      ],
+      "keywords": [
+        "uniform",
+        "dress code",
+        "attire"
+      ],
+      "answer": "[Verify with Office] Students must wear the prescribed DPS Hapur uniform neatly on all school days, with house uniform on designated PT/activity days. Confirm exact uniform specifications from the school office/almanac."
+    },
+    {
+      "id": "RUL-02",
+      "category": "School rules and policies",
+      "question": "What is the winter uniform?",
+      "variations": [
+        "Winter dress code",
+        "Blazer and sweater rules"
+      ],
+      "keywords": [
+        "winter uniform",
+        "sweater",
+        "blazer",
+        "trousers"
+      ],
+      "answer": "[Verify with Office] The winter uniform includes the school's prescribed full-sleeve shirt, trousers/skirt, tie, belt, sweater, and school blazer. Confirm exact dates for switching to winter uniform via school notice."
+    },
+    {
+      "id": "RUL-03",
+      "category": "School rules and policies",
+      "question": "What is the summer uniform?",
+      "variations": [
+        "Summer dress code",
+        "Regular summer attire"
+      ],
+      "keywords": [
+        "summer uniform",
+        "half sleeve",
+        "shirt",
+        "shoes"
+      ],
+      "answer": "[Verify with Office] The summer uniform includes the prescribed half-sleeve shirt, shorts/skirt/trousers, school belt, tie (as applicable), socks, and black shoes. Confirm exact specifications in the school almanac."
+    },
+    {
+      "id": "RUL-04",
+      "category": "School rules and policies",
+      "question": "Are mobile phones allowed?",
+      "variations": [
+        "Can students bring phones to school?",
+        "Mobile phone policy"
+      ],
+      "keywords": [
+        "mobile phones",
+        "allowed",
+        "gadgets",
+        "rules"
+      ],
+      "answer": "[Sample Info] No, students are generally not permitted to bring mobile phones or personal electronic gadgets to school unless specifically authorized by the school."
+    },
+    {
+      "id": "RUL-05",
+      "category": "School rules and policies",
+      "question": "What are the rules regarding student discipline?",
+      "variations": [
+        "Code of conduct",
+        "Discipline guidelines"
+      ],
+      "keywords": [
+        "discipline",
+        "code of conduct",
+        "behavior",
+        "rules"
+      ],
+      "answer": "[Sample Info] Students are expected to maintain punctuality, wear neat uniforms, carry their school ID card, respect teachers and peers, and take care of school property."
+    },
+    {
+      "id": "RUL-06",
+      "category": "School rules and policies",
+      "question": "What is the attendance policy?",
+      "variations": [
+        "Attendance rules for students",
+        "Regular attendance requirement"
+      ],
+      "keywords": [
+        "attendance policy",
+        "75%",
+        "absent",
+        "regular"
+      ],
+      "answer": "[Sample Info] Regular attendance is mandatory, and students are expected to maintain at least 75% attendance as per CBSE guidelines, with prior written notes for any absence."
+    },
+    {
+      "id": "RUL-07",
+      "category": "School rules and policies",
+      "question": "What are the rules for late arrival?",
+      "variations": [
+        "What happens if a student comes late?",
+        "Late coming policy"
+      ],
+      "keywords": [
+        "late arrival",
+        "late coming",
+        "gate",
+        "punctuality"
+      ],
+      "answer": "[Sample Info] Students arriving after gate closure are recorded as late in the almanac/register, and repeated late arrivals may require a parent explanation or meeting."
+    },
+    {
+      "id": "RUL-08",
+      "category": "School rules and policies",
+      "question": "What is the leave application procedure?",
+      "variations": [
+        "How to apply for student leave?",
+        "Medical leave application"
+      ],
+      "keywords": [
+        "leave",
+        "application",
+        "procedure",
+        "sick leave"
+      ],
+      "answer": "[Sample Info] For short leave, parents should submit a leave note in the student almanac. For 3 or more days of medical leave, a formal application addressed to the Principal along with a doctor's certificate is typically required."
+    },
+    {
+      "id": "RUL-09",
+      "category": "School rules and policies",
+      "question": "Are students allowed to wear smartwatches?",
+      "variations": [
+        "Smartwatch rules in school",
+        "Electronic watches allowed?"
+      ],
+      "keywords": [
+        "smartwatches",
+        "watch",
+        "electronic",
+        "allowed"
+      ],
+      "answer": "[Sample Info] Smartwatches and internet/camera-enabled wearables are generally not permitted in school or during examinations; simple analog watches may be allowed. Confirm exact rule in the school almanac."
+    },
+    {
+      "id": "RUL-10",
+      "category": "School rules and policies",
+      "question": "Where can I read the school rules?",
+      "variations": [
+        "Student handbook or almanac",
+        "School policy document"
+      ],
+      "keywords": [
+        "read",
+        "school rules",
+        "almanac",
+        "handbook"
+      ],
+      "answer": "[Sample Info] Complete school rules and code of conduct are printed in the Student Almanac/Diary and may also be available on the official school website."
+    },
+    {
+      "id": "RUL-11",
+      "category": "School rules and policies",
+      "question": "What is the school's anti-bullying policy?",
+      "variations": [
+        "Bullying prevention rules",
+        "Zero tolerance for bullying"
+      ],
+      "keywords": [
+        "anti-bullying",
+        "bullying",
+        "safety",
+        "harassment"
+      ],
+      "answer": "[Sample Info] Schools maintain a zero-tolerance policy toward bullying, teasing, or harassment. Any incident should be reported immediately to a Class Teacher, Counsellor, or the Principal for prompt action."
+    },
+    {
+      "id": "RUL-12",
+      "category": "School rules and policies",
+      "question": "What is the school safety policies?",
+      "variations": [
+        "Campus safety measures",
+        "Student security rules"
+      ],
+      "keywords": [
+        "safety",
+        "policies",
+        "security",
+        "id card",
+        "gate"
+      ],
+      "answer": "[Sample Info] Campus safety policies typically include guarded entry gates, visitor verification, student/parent escort ID cards, CCTV monitoring, fire/safety drills, and supervised dispersal."
+    },
+    {
+      "id": "HOL-01",
+      "category": "Holidays and school calendar",
+      "question": "When does the summer vacation begin?",
+      "variations": [
+        "Summer holiday start date",
+        "May June vacation"
+      ],
+      "keywords": [
+        "summer vacation",
+        "begin",
+        "start",
+        "may"
+      ],
+      "answer": "[Sample Info] Summer vacation generally begins in mid-to-late May as per the annual academic calendar. Check the official DPS Hapur holiday list for exact dates."
+    },
+    {
+      "id": "HOL-02",
+      "category": "Holidays and school calendar",
+      "question": "When does the school reopen after summer vacation?",
+      "variations": [
+        "School reopening date in July",
+        "End of summer break"
+      ],
+      "keywords": [
+        "reopen",
+        "after summer",
+        "july",
+        "vacation"
+      ],
+      "answer": "[Sample Info] Schools typically reopen in late June or the first week of July. Confirm the exact reopening date from the official school circular."
+    },
+    {
+      "id": "HOL-03",
+      "category": "Holidays and school calendar",
+      "question": "When are winter vacations?",
+      "variations": [
+        "Winter break dates",
+        "December January holidays"
+      ],
+      "keywords": [
+        "winter vacations",
+        "break",
+        "december",
+        "january"
+      ],
+      "answer": "[Sample Info] Winter vacations usually take place in late December to early January (often around Christmas/New Year and adjusted for cold-wave advisories)."
+    },
+    {
+      "id": "HOL-04",
+      "category": "Holidays and school calendar",
+      "question": "Where can I find the holiday calendar?",
+      "variations": [
+        "List of school holidays",
+        "Download holiday list"
+      ],
+      "keywords": [
+        "holiday calendar",
+        "list",
+        "almanac",
+        "find"
+      ],
+      "answer": "[Verify with Office] The annual holiday list is provided in the Student Almanac and uploaded to the official DPS Hapur website/parent portal."
+    },
+    {
+      "id": "HOL-05",
+      "category": "Holidays and school calendar",
+      "question": "Is school closed on national holidays?",
+      "variations": [
+        "Gazetted and national holidays",
+        "Republic Day and Independence Day"
+      ],
+      "keywords": [
+        "national holidays",
+        "closed",
+        "gazetted",
+        "republic day"
+      ],
+      "answer": "[Sample Info] Regular classes remain closed on national and gazetted public holidays; special morning flag-hoisting ceremonies may be held for Republic Day and Independence Day as notified."
+    },
+    {
+      "id": "HOL-06",
+      "category": "Holidays and school calendar",
+      "question": "How can I check sudden holiday announcements?",
+      "variations": [
+        "Weather or emergency holiday update",
+        "Rain or cold wave holiday"
+      ],
+      "keywords": [
+        "sudden holiday",
+        "announcement",
+        "weather",
+        "rain",
+        "emergency"
+      ],
+      "answer": "[Sample Info] Sudden holiday announcements (such as weather or District Magistrate orders) are shared via official parent SMS/WhatsApp/app alerts and posted on the school website."
+    },
+    {
+      "id": "HOL-07",
+      "category": "Holidays and school calendar",
+      "question": "Where are school circulars published?",
+      "variations": [
+        "Check latest school circulars",
+        "Parent notice board"
+      ],
+      "keywords": [
+        "circulars",
+        "published",
+        "notices",
+        "portal"
+      ],
+      "answer": "[Verify with Office] Official circulars are published on the DPS Hapur website/parent portal and shared via registered parent communication channels."
+    },
+    {
+      "id": "HOL-08",
+      "category": "Holidays and school calendar",
+      "question": "How can parents receive holiday notifications?",
+      "variations": [
+        "SMS or app alerts for holidays",
+        "Register phone for notices"
+      ],
+      "keywords": [
+        "receive",
+        "notifications",
+        "sms",
+        "alerts",
+        "parents"
+      ],
+      "answer": "[Sample Info] Ensure your current mobile number and email are updated with the school office/class teacher so you receive automated SMS, portal, or official broadcast alerts."
+    },
+    {
+      "id": "HOL-09",
+      "category": "Holidays and school calendar",
+      "question": "Is the school open during festive holidays?",
+      "variations": [
+        "Diwali Holi Eid holidays",
+        "Festival breaks"
+      ],
+      "keywords": [
+        "festive",
+        "holidays",
+        "diwali",
+        "holi",
+        "eid"
+      ],
+      "answer": "[Sample Info] No, the school remains closed on major gazetted festivals as listed in the annual academic holiday calendar."
+    },
+    {
+      "id": "HOL-10",
+      "category": "Holidays and school calendar",
+      "question": "Where can I find the academic calendar?",
+      "variations": [
+        "Year planner for DPS Hapur",
+        "Event and exam calendar"
+      ],
+      "keywords": [
+        "academic calendar",
+        "planner",
+        "schedule",
+        "find"
+      ],
+      "answer": "[Verify with Office] The annual academic calendar is printed in the Student Almanac and available on the official DPS Hapur website/parent portal."
+    },
+    {
+      "id": "CLB-01",
+      "category": "Clubs and extracurricular activities",
+      "question": "Which clubs are available at DPS Hapur?",
+      "variations": [
+        "Student clubs at school",
+        "List of school clubs"
+      ],
+      "keywords": [
+        "clubs",
+        "available",
+        "science club",
+        "maths club",
+        "eco club"
+      ],
+      "answer": "DPS Hapur mentions Science Club, Maths Club, Eco Club, and English Club among its student clubs."
+    },
+    {
+      "id": "CLB-02",
+      "category": "Clubs and extracurricular activities",
+      "question": "Does the school have a Science Club?",
+      "variations": [
+        "Science club activities",
+        "Join Science Club"
+      ],
+      "keywords": [
+        "science club",
+        "club",
+        "science"
+      ],
+      "answer": "Yes, DPS Hapur has a Science Club."
+    },
+    {
+      "id": "CLB-03",
+      "category": "Clubs and extracurricular activities",
+      "question": "Is there a Robotics Club?",
+      "variations": [
+        "Robotics activities at school",
+        "STEM robotics"
+      ],
+      "keywords": [
+        "robotics",
+        "club",
+        "atl",
+        "tinkering"
+      ],
+      "answer": "[Verify with Office] While DPS Hapur has an Atal Tinkering Lab for practical STEM and innovation activities, please confirm with the school office whether a separate Robotics Club is currently active."
+    },
+    {
+      "id": "CLB-04",
+      "category": "Clubs and extracurricular activities",
+      "question": "Does the school have a Coding Club?",
+      "variations": [
+        "Programming club",
+        "Computer club"
+      ],
+      "keywords": [
+        "coding club",
+        "computer",
+        "programming"
+      ],
+      "answer": "[Verify with Office] DPS Hapur has a Computer Science lab and Atal Tinkering Lab; please verify with the Computer Science department if a separate Coding Club is scheduled this session."
+    },
+    {
+      "id": "CLB-05",
+      "category": "Clubs and extracurricular activities",
+      "question": "Are debate competitions organized?",
+      "variations": [
+        "Debate and elocution events",
+        "Public speaking"
+      ],
+      "keywords": [
+        "debate",
+        "competitions",
+        "speaking",
+        "english club"
+      ],
+      "answer": "[Sample Info] Yes, literary and speaking activities such as debates and declamations are typically conducted through school houses and the English Club."
+    },
+    {
+      "id": "CLB-06",
+      "category": "Clubs and extracurricular activities",
+      "question": "Are students encouraged to participate in quizzes?",
+      "variations": [
+        "Quiz competitions and Olympiads",
+        "GK quiz"
+      ],
+      "keywords": [
+        "quiz",
+        "quizzes",
+        "competitions",
+        "encouraged"
+      ],
+      "answer": "[Sample Info] Yes, students are encouraged to participate in inter-house and inter-school quizzes as well as subject competitions."
+    },
+    {
+      "id": "CLB-07",
+      "category": "Clubs and extracurricular activities",
+      "question": "Does the school organize inter-house competitions?",
+      "variations": [
+        "House system competitions",
+        "Inter-house events"
+      ],
+      "keywords": [
+        "inter-house",
+        "competitions",
+        "house",
+        "events"
+      ],
+      "answer": "[Sample Info] Yes, inter-house cultural, academic, and sports competitions are held across the academic year to build teamwork and leadership."
+    },
+    {
+      "id": "CLB-08",
+      "category": "Clubs and extracurricular activities",
+      "question": "Are music and dance classes available?",
+      "variations": [
+        "Performing arts classes",
+        "Vocal, instrumental, and dance"
+      ],
+      "keywords": [
+        "music",
+        "dance",
+        "classes",
+        "performing arts"
+      ],
+      "answer": "[Sample Info] Performing arts such as music and dance are commonly part of school co-curricular periods and cultural events. Confirm specific options with the school office."
+    },
+    {
+      "id": "CLB-09",
+      "category": "Clubs and extracurricular activities",
+      "question": "Are art and craft activities organized?",
+      "variations": [
+        "Drawing and painting classes",
+        "Art activities"
+      ],
+      "keywords": [
+        "art",
+        "craft",
+        "drawing",
+        "painting"
+      ],
+      "answer": "[Sample Info] Yes, art and craft activities are integrated into co-curricular learning and school competitions."
+    },
+    {
+      "id": "CLB-10",
+      "category": "Clubs and extracurricular activities",
+      "question": "Does the school organize annual functions?",
+      "variations": [
+        "Annual Day celebration",
+        "Cultural annual function"
+      ],
+      "keywords": [
+        "annual functions",
+        "annual day",
+        "celebration",
+        "cultural"
+      ],
+      "answer": "[Sample Info] Yes, annual functions and cultural programs are organized as per the school's annual event calendar."
+    },
+    {
+      "id": "CLB-11",
+      "category": "Clubs and extracurricular activities",
+      "question": "Are educational trips organized?",
+      "variations": [
+        "School excursions and picnics",
+        "Field trips"
+      ],
+      "keywords": [
+        "educational trips",
+        "excursions",
+        "picnic",
+        "field trip"
+      ],
+      "answer": "[Sample Info] Educational trips and excursions are organized periodically with prior written parent consent and teacher supervision."
+    },
+    {
+      "id": "CLB-12",
+      "category": "Clubs and extracurricular activities",
+      "question": "Does the school conduct a Science Exhibition?",
+      "variations": [
+        "Science fair or ATL showcase",
+        "Project exhibition"
+      ],
+      "keywords": [
+        "science exhibition",
+        "fair",
+        "projects",
+        "models"
+      ],
+      "answer": "[Sample Info] Students showcase science and STEM projects through school exhibitions and Atal Tinkering Lab / Science Club activities. Check the academic calendar for this year's dates."
+    },
+    {
+      "id": "SPT-01",
+      "category": "Sports and physical education",
+      "question": "Which sports facilities are available?",
+      "variations": [
+        "Sports at DPS Hapur",
+        "Games offered in school"
+      ],
+      "keywords": [
+        "sports",
+        "facilities",
+        "games",
+        "available"
+      ],
+      "answer": "DPS Hapur lists basketball, taekwondo, skating, tennis, football, cricket, table tennis, athletics, swimming, and chess."
+    },
+    {
+      "id": "SPT-02",
+      "category": "Sports and physical education",
+      "question": "Does the school have a playground?",
+      "variations": [
+        "Sports ground at DPS Hapur",
+        "Outdoor field"
+      ],
+      "keywords": [
+        "playground",
+        "ground",
+        "field",
+        "outdoor"
+      ],
+      "answer": "Yes, DPS Hapur provides outdoor grounds and courts supporting athletics, football, cricket, basketball, tennis, and skating."
+    },
+    {
+      "id": "SPT-03",
+      "category": "Sports and physical education",
+      "question": "Are football facilities available?",
+      "variations": [
+        "Football ground at school",
+        "Can students play football?"
+      ],
+      "keywords": [
+        "football",
+        "soccer",
+        "sports"
+      ],
+      "answer": "Yes, football is among the sports facilities available at DPS Hapur."
+    },
+    {
+      "id": "SPT-04",
+      "category": "Sports and physical education",
+      "question": "Does the school provide cricket coaching?",
+      "variations": [
+        "Cricket facility and coaching",
+        "Cricket team"
+      ],
+      "keywords": [
+        "cricket",
+        "coaching",
+        "sports"
+      ],
+      "answer": "DPS Hapur lists cricket among its available sports. Please confirm coaching schedules and age groups with the Sports Department."
+    },
+    {
+      "id": "SPT-05",
+      "category": "Sports and physical education",
+      "question": "Are basketball facilities available?",
+      "variations": [
+        "Basketball court at DPS Hapur",
+        "Can students play basketball?"
+      ],
+      "keywords": [
+        "basketball",
+        "court",
+        "sports"
+      ],
+      "answer": "Yes, basketball is available at DPS Hapur."
+    },
+    {
+      "id": "SPT-06",
+      "category": "Sports and physical education",
+      "question": "Does the school organize annual sports competitions?",
+      "variations": [
+        "Annual Sports Day",
+        "Sports meet at school"
+      ],
+      "keywords": [
+        "annual sports",
+        "sports day",
+        "competitions",
+        "athletics"
+      ],
+      "answer": "[Sample Info] Yes, schools conduct Annual Sports Meets and inter-house athletic competitions as scheduled in the school calendar."
+    },
+    {
+      "id": "SPT-07",
+      "category": "Sports and physical education",
+      "question": "Are inter-school sports competitions conducted?",
+      "variations": [
+        "External tournaments",
+        "Inter-DPS or CBSE cluster games"
+      ],
+      "keywords": [
+        "inter-school",
+        "tournaments",
+        "sports competitions"
+      ],
+      "answer": "[Sample Info] Selected student athletes regularly represent the school in inter-school, cluster, and inter-DPS tournaments as notified by the Sports Department."
+    },
+    {
+      "id": "SPT-08",
+      "category": "Sports and physical education",
+      "question": "Are indoor games available?",
+      "variations": [
+        "Table tennis and chess",
+        "Indoor sports room"
+      ],
+      "keywords": [
+        "indoor games",
+        "chess",
+        "table tennis"
+      ],
+      "answer": "Yes, DPS Hapur offers indoor games such as table tennis and chess."
+    },
+    {
+      "id": "SPT-09",
+      "category": "Sports and physical education",
+      "question": "Does the school have physical education classes?",
+      "variations": [
+        "PT and PE periods",
+        "Physical education subject"
+      ],
+      "keywords": [
+        "physical education",
+        "pt",
+        "pe",
+        "fitness"
+      ],
+      "answer": "[Sample Info] Yes, Physical Education/games periods are part of the regular weekly timetable, and Physical Education is also a popular CBSE senior elective."
+    },
+    {
+      "id": "SPT-10",
+      "category": "Sports and physical education",
+      "question": "How can students participate in sports events?",
+      "variations": [
+        "Join school sports team",
+        "Trials for sports"
+      ],
+      "keywords": [
+        "participate",
+        "sports events",
+        "trials",
+        "team"
+      ],
+      "answer": "[Sample Info] Students can sign up during sports trials or contact their Physical Education teacher / House In-charge when team notices are announced."
+    },
+    {
+      "id": "DOC-01",
+      "category": "Certificates and important documents",
+      "question": "How can I apply for a Transfer Certificate?",
+      "variations": [
+        "TC application process",
+        "School leaving certificate"
+      ],
+      "keywords": [
+        "transfer certificate",
+        "tc",
+        "apply",
+        "leaving"
+      ],
+      "answer": "[Sample Info] Parents must submit a written TC application to the School Office/Principal in advance (typically 15–30 days), along with fee and library clearance."
+    },
+    {
+      "id": "DOC-02",
+      "category": "Certificates and important documents",
+      "question": "How can I obtain a Bonafide Certificate?",
+      "variations": [
+        "Get bonafide student certificate",
+        "Study certificate"
+      ],
+      "keywords": [
+        "bonafide certificate",
+        "obtain",
+        "student certificate"
+      ],
+      "answer": "[Sample Info] Submit a written parent request stating the student's name, class, admission number, and purpose at the School Admin Office during working hours."
+    },
+    {
+      "id": "DOC-03",
+      "category": "Certificates and important documents",
+      "question": "How can I request a duplicate report card?",
+      "variations": [
+        "Lost report card",
+        "Reissue marksheet"
+      ],
+      "keywords": [
+        "duplicate",
+        "report card",
+        "lost",
+        "marksheet"
+      ],
+      "answer": "[Sample Info] Submit a written application from the parent at the School Office with student details. A nominal processing fee may apply as per school rules."
+    },
+    {
+      "id": "DOC-04",
+      "category": "Certificates and important documents",
+      "question": "How can I obtain a character certificate?",
+      "variations": [
+        "Conduct certificate request",
+        "Character certificate for Class 12"
+      ],
+      "keywords": [
+        "character certificate",
+        "conduct",
+        "obtain"
+      ],
+      "answer": "[Sample Info] Character certificates are typically issued along with passing/TC documents or upon written request submitted at the School Admin Office."
+    },
+    {
+      "id": "DOC-05",
+      "category": "Certificates and important documents",
+      "question": "How can I correct a spelling mistake in school records?",
+      "variations": [
+        "Name or DOB correction",
+        "Update student record"
+      ],
+      "keywords": [
+        "spelling mistake",
+        "correction",
+        "name",
+        "records",
+        "birth certificate"
+      ],
+      "answer": "[Sample Info] Submit a written correction request at the School Office along with supporting legal documents (such as the Birth Certificate or CBSE guidelines for Board classes)."
+    },
+    {
+      "id": "DOC-06",
+      "category": "Certificates and important documents",
+      "question": "How can I request a student ID card?",
+      "variations": [
+        "Duplicate ID card",
+        "Lost school ID card"
+      ],
+      "keywords": [
+        "student id card",
+        "id card",
+        "duplicate",
+        "lost"
+      ],
+      "answer": "[Sample Info] New students receive an ID card after admission. If lost or damaged, parents can request a replacement ID card through the Class Teacher / Admin Office."
+    },
+    {
+      "id": "DOC-07",
+      "category": "Certificates and important documents",
+      "question": "How long does it take to issue a Transfer Certificate?",
+      "variations": [
+        "TC processing time",
+        "Days needed for TC"
+      ],
+      "keywords": [
+        "how long",
+        "issue",
+        "transfer certificate",
+        "days"
+      ],
+      "answer": "[Sample Info] Once clearance from Accounts, Library, and Transport is completed, a Transfer Certificate typically takes about 7 to 15 working days. Confirm exact timelines with the office."
+    },
+    {
+      "id": "DOC-08",
+      "category": "Certificates and important documents",
+      "question": "Where should parents submit certificate applications?",
+      "variations": [
+        "Where to submit TC or bonafide request?",
+        "Office counter for certificates"
+      ],
+      "keywords": [
+        "where",
+        "submit",
+        "certificate",
+        "applications",
+        "admin office"
+      ],
+      "answer": "[Sample Info] Certificate applications should be submitted at the School Administrative Office / Reception Desk during working hours."
+    },
+    {
+      "id": "CON-01",
+      "category": "Contact and general assistance",
+      "question": "What is the school's contact number?",
+      "variations": [
+        "DPS Hapur phone number",
+        "Helpline telephone"
+      ],
+      "keywords": [
+        "contact number",
+        "phone",
+        "call",
+        "telephone"
+      ],
+      "answer": "[Verify with Office] The official phone number is not stored in this offline sample file. Please verify the current contact number from the official DPS Hapur website or school almanac."
+    },
+    {
+      "id": "CON-02",
+      "category": "Contact and general assistance",
+      "question": "What is the official email address?",
+      "variations": [
+        "DPS Hapur email id",
+        "School email"
+      ],
+      "keywords": [
+        "email",
+        "email address",
+        "mail"
+      ],
+      "answer": "[Verify with Office] The official email address is not stored in this offline sample file. Please verify the official DPS Hapur email address on the school's website."
+    },
+    {
+      "id": "CON-03",
+      "category": "Contact and general assistance",
+      "question": "What is the school's complete address?",
+      "variations": [
+        "DPS Hapur full address",
+        "Pin code and address"
+      ],
+      "keywords": [
+        "complete address",
+        "address",
+        "preet vihar",
+        "245101",
+        "hapur"
+      ],
+      "answer": "Delhi Public School Hapur, Delhi Road, Preet Vihar, Hapur, Uttar Pradesh - 245101."
+    },
+    {
+      "id": "CON-04",
+      "category": "Contact and general assistance",
+      "question": "How can I contact the reception?",
+      "variations": [
+        "Reception desk contact",
+        "Front office help"
+      ],
+      "keywords": [
+        "contact",
+        "reception",
+        "front office"
+      ],
+      "answer": "[Verify with Office] You can reach the reception desk in person at Delhi Road, Preet Vihar, Hapur during working hours or via the official phone number listed on the school website."
+    },
+    {
+      "id": "CON-05",
+      "category": "Contact and general assistance",
+      "question": "How can I contact the accounts department?",
+      "variations": [
+        "Accounts office phone or email",
+        "Fee counter contact"
+      ],
+      "keywords": [
+        "contact",
+        "accounts department",
+        "fee counter"
+      ],
+      "answer": "[Verify with Office] Visit the School Accounts Counter during office hours or call the school reception to be connected to the Accounts Department."
+    },
+    {
+      "id": "CON-06",
+      "category": "Contact and general assistance",
+      "question": "How can I contact the admission department?",
+      "variations": [
+        "Admission cell contact",
+        "Admission desk"
+      ],
+      "keywords": [
+        "contact",
+        "admission department",
+        "admission cell"
+      ],
+      "answer": "[Verify with Office] Visit the Admission Office at DPS Hapur during working hours or check the official website for the Admission Desk phone/email."
+    },
+    {
+      "id": "CON-07",
+      "category": "Contact and general assistance",
+      "question": "How can I contact the transport department?",
+      "variations": [
+        "Transport desk phone",
+        "Bus department contact"
+      ],
+      "keywords": [
+        "contact",
+        "transport department",
+        "bus office"
+      ],
+      "answer": "[Verify with Office] Contact the Transport In-charge via the School Office/Reception during working hours."
+    },
+    {
+      "id": "CON-08",
+      "category": "Contact and general assistance",
+      "question": "Where can I find the official school website?",
+      "variations": [
+        "DPS Hapur website URL",
+        "Find school website"
+      ],
+      "keywords": [
+        "official school website",
+        "website",
+        "url",
+        "find"
+      ],
+      "answer": "[Verify with Office] Please verify the official DPS Hapur website link from your school almanac, fee slip, or directly from the school office."
+    },
+    {
+      "id": "CON-09",
+      "category": "Contact and general assistance",
+      "question": "Where can I find the latest school notices?",
+      "variations": [
+        "School circulars and announcements",
+        "Latest updates"
+      ],
+      "keywords": [
+        "latest",
+        "school notices",
+        "circulars",
+        "updates"
+      ],
+      "answer": "[Verify with Office] Latest notices are published on the official school website's Notice/Circular section, parent portal, and the campus notice board."
+    },
+    {
+      "id": "CON-10",
+      "category": "Contact and general assistance",
+      "question": "How can I report a technical problem with the school portal?",
+      "variations": [
+        "Portal login issue",
+        "App or website error help"
+      ],
+      "keywords": [
+        "technical problem",
+        "portal",
+        "error",
+        "login",
+        "support"
+      ],
+      "answer": "[Sample Info] For parent/student portal issues (do not share passwords), contact the School IT/Portal Helpdesk via the official support email or school office with your admission number and a screenshot of the error."
     }
   ]
 }
