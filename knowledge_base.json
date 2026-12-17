@@ -1,0 +1,666 @@
+{
+  "metadata": {
+    "school_name": "Delhi Public School",
+    "tagline": "Knowledge, Character & Excellence (Sample School)",
+    "is_sample_data": true,
+    "disclaimer": "All school timings, fees, dates, policies, and contact details in this file are SAMPLE data created for educational project purposes. Edit this JSON file to customize it for your own school.",
+    "office_contact_fallback": "Sample School Office (+91-00000-00000 | info@sample-school.edu.example, Mon-Sat 8:30 AM - 2:30 PM)"
+  },
+  "faqs": [
+    {
+      "id": "TIM-01",
+      "category": "School timings",
+      "question": "What are the regular school timings?",
+      "variations": [
+        "When does school start and end?",
+        "School timing kya hai?",
+        "School kab khulta hai aur chhutti kab hoti hai?",
+        "What time do classes begin?",
+        "Daily school hours"
+      ],
+      "keywords": ["timing", "timings", "hours", "start", "end", "chhutti", "samay", "kab"],
+      "answer": "[Sample Info] Regular school timings are 8:00 AM to 2:00 PM (Monday to Friday) for Classes I to XII. Pre-Primary (Nursery to KG) timings are 8:30 AM to 12:30 PM. Gates open at 7:40 AM."
+    },
+    {
+      "id": "TIM-02",
+      "category": "School timings",
+      "question": "Are school timings different on Saturdays?",
+      "variations": [
+        "Is Saturday a half day?",
+        "Saturday ko school timing kya hai?",
+        "Is school open on Saturday?",
+        "Weekend class hours"
+      ],
+      "keywords": ["saturday", "weekend", "half day", "shanivar", "open"],
+      "answer": "[Sample Info] On working Saturdays (1st, 3rd, and 5th Saturdays), school runs on a half-day activity schedule from 8:00 AM to 12:00 PM. The 2nd and 4th Saturdays are holidays for students."
+    },
+    {
+      "id": "TIM-03",
+      "category": "School timings",
+      "question": "Do school timings change in summer and winter?",
+      "variations": [
+        "What are the winter school timings?",
+        "Summer vs winter schedule",
+        "Sardi aur garmi mein school timing",
+        "Seasonal timing change"
+      ],
+      "keywords": ["summer", "winter", "sardi", "garmi", "seasonal", "timing"],
+      "answer": "[Sample Info] Yes. Summer timings (April to October) are 7:45 AM to 1:45 PM, and Winter timings (November to February) are 8:30 AM to 2:30 PM. Any official change is notified through the school notice board."
+    },
+    {
+      "id": "TIM-04",
+      "category": "School timings",
+      "question": "What is the lunch break and morning assembly time?",
+      "variations": [
+        "When is recess or lunch break?",
+        "Morning prayer time",
+        "Assembly aur lunch kab hota hai?",
+        "Break schedule"
+      ],
+      "keywords": ["assembly", "lunch", "recess", "break", "prayer", "tiffin"],
+      "answer": "[Sample Info] Morning assembly is held from 8:00 AM to 8:20 AM. There is a short fruit break at 10:15 AM (10 minutes) and the main lunch break is from 11:45 AM to 12:15 PM."
+    },
+    {
+      "id": "TIM-05",
+      "category": "School timings",
+      "question": "What are the school office and visiting hours for parents?",
+      "variations": [
+        "When can parents visit the school office?",
+        "Principal meeting hours",
+        "Office timing kya hai?",
+        "Accounts office timings"
+      ],
+      "keywords": ["office", "parents", "visiting", "principal", "meeting", "hours"],
+      "answer": "[Sample Info] The school reception and fee office are open Monday to Saturday from 8:30 AM to 2:30 PM. Parents wishing to meet the Principal or teachers are requested to book a slot between 12:30 PM and 2:00 PM."
+    },
+
+    {
+      "id": "ADM-01",
+      "category": "Admission procedures",
+      "question": "How can I apply for admission to the school?",
+      "variations": [
+        "What is the admission process?",
+        "Admission kaise hota hai?",
+        "How to get admission in this school?",
+        "Steps for new admission"
+      ],
+      "keywords": ["admission", "apply", "process", "procedure", "form", "dakhila"],
+      "answer": "[Sample Info] The admission process has 4 steps: (1) Collect or submit the registration form at the Admission Office or school portal, (2) Attend an informal interaction (Nursery-Class I) or basic readiness test (Class II onward), (3) Document verification, and (4) Fee submission to confirm the seat."
+    },
+    {
+      "id": "ADM-02",
+      "category": "Admission procedures",
+      "question": "What documents are required for admission?",
+      "variations": [
+        "Documents needed for new student registration",
+        "Admission ke liye kya documents chahiye?",
+        "Required certificates for admission",
+        "Transfer certificate requirement"
+      ],
+      "keywords": ["documents", "certificate", "birth", "tc", "transfer", "photos", "kagaz"],
+      "answer": "[Sample Info] Required documents include: Birth Certificate copy, Transfer Certificate (TC) from the previous school (for Class II and above), previous year's report card, 4 passport-size photographs of the student, 2 family photographs, and address/ID proof of parents."
+    },
+    {
+      "id": "ADM-03",
+      "category": "Admission procedures",
+      "question": "What is the minimum age limit for Nursery and Class 1 admission?",
+      "variations": [
+        "Age criteria for admission",
+        "Nursery admission age limit",
+        "Class 1 mein admission ki age kya hai?",
+        "Minimum age for Kindergarten"
+      ],
+      "keywords": ["age", "limit", "criteria", "nursery", "class 1", "kg", "umar"],
+      "answer": "[Sample Info] As per standard sample guidelines, a child should be at least 3+ years for Nursery, 4+ years for LKG, 5+ years for UKG, and 6+ years for Class I as of March 31 of the academic year."
+    },
+    {
+      "id": "ADM-04",
+      "category": "Admission procedures",
+      "question": "When do admissions open for the new academic session?",
+      "variations": [
+        "Admission dates and schedule",
+        "New session admission kab start hota hai?",
+        "Registration opening month",
+        "When can we take admission forms?"
+      ],
+      "keywords": ["open", "dates", "session", "registration", "when", "kab", "month"],
+      "answer": "[Sample Info] Registrations for the new academic session (April–March) typically open in November and continue until seats are filled, usually by February. Mid-term transfers are considered subject to seat availability."
+    },
+    {
+      "id": "ADM-05",
+      "category": "Admission procedures",
+      "question": "Is there an entrance test for admission?",
+      "variations": [
+        "Do students have to write an admission test?",
+        "Admission ke liye exam hota hai kya?",
+        "Interaction or written test for Class 6 or 9",
+        "Admission test syllabus"
+      ],
+      "keywords": ["entrance", "test", "exam", "interview", "interaction", "written"],
+      "answer": "[Sample Info] For Nursery to Class I, there is only a friendly parent-child interaction. For Classes II to IX and XI, a basic aptitude assessment in English, Mathematics, and Science is conducted to understand the student's readiness."
+    },
+
+    {
+      "id": "SUB-01",
+      "category": "Subjects and curriculum",
+      "question": "Which curriculum or board does the school follow?",
+      "variations": [
+        "Is the school CBSE or ICSE?",
+        "School kis board se affiliated hai?",
+        "What syllabus is taught?",
+        "Education board details"
+      ],
+      "keywords": ["board", "cbse", "icse", "curriculum", "syllabus", "affiliation"],
+      "answer": "[Sample Info] Delhi Public School follows the CBSE-aligned NCERT curriculum framework from Balvatika/Nursery to Class XII, emphasizing activity-based and competency-oriented learning."
+    },
+    {
+      "id": "SUB-02",
+      "category": "Subjects and curriculum",
+      "question": "What subjects are taught in Primary and Middle classes?",
+      "variations": [
+        "Subjects for Class 1 to 8",
+        "Primary aur middle school mein kaun se subjects hote hain?",
+        "List of subjects in middle wing",
+        "Languages taught in school"
+      ],
+      "keywords": ["primary", "middle", "subjects", "vishay", "english", "hindi", "math", "science"],
+      "answer": "[Sample Info] Primary & Middle classes (Classes I–VIII) cover English, Hindi, Mathematics, Environmental Studies/Science, Social Science, Computer Science/Coding, General Knowledge, Art & Craft, Music, and Physical Education. A third language (Sanskrit or French) is introduced in Classes VI–VIII."
+    },
+    {
+      "id": "SUB-03",
+      "category": "Subjects and curriculum",
+      "question": "Which streams are offered in Class 11 and Class 12?",
+      "variations": [
+        "Senior secondary streams available",
+        "11th aur 12th mein kaun si streams hain?",
+        "Does the school offer Science, Commerce and Humanities?",
+        "Optional subjects in Class 11"
+      ],
+      "keywords": ["stream", "streams", "11", "12", "science", "commerce", "arts", "humanities"],
+      "answer": "[Sample Info] For Classes XI and XII, three streams are available: (1) Science (Physics, Chemistry, Mathematics/Biology), (2) Commerce (Accountancy, Business Studies, Economics), and (3) Humanities/Arts (History, Political Science, Sociology/Psychology). Optional electives include Computer Science, Artificial Intelligence, Informatics Practices, and Physical Education."
+    },
+    {
+      "id": "SUB-04",
+      "category": "Subjects and curriculum",
+      "question": "Does the school teach Artificial Intelligence and Coding?",
+      "variations": [
+        "Are computer and AI classes included?",
+        "Kya school mein AI aur coding sikhate hain?",
+        "Robotics and computer curriculum",
+        "STEM subjects"
+      ],
+      "keywords": ["ai", "artificial intelligence", "coding", "computer", "python", "robotics", "stem"],
+      "answer": "[Sample Info] Yes! Basic Computer Literacy starts from Class I, block coding and Python programming are taught from Class VI onward, and Artificial Intelligence is offered as a skill/elective module for Classes VIII to XII."
+    },
+    {
+      "id": "SUB-05",
+      "category": "Subjects and curriculum",
+      "question": "What co-curricular and sports activities are part of the curriculum?",
+      "variations": [
+        "Extra curricular activities in school",
+        "Clubs and hobbies offered",
+        "Padhai ke alawa aur kya activities hoti hain?",
+        "Art, music, and sports programs"
+      ],
+      "keywords": ["clubs", "activities", "cocurricular", "extracurricular", "music", "dance", "art", "sports"],
+      "answer": "[Sample Info] Students participate in weekly club periods including Science Club, Eco Club, Coding & Robotics Club, Debate & Literary Club, Music, Dance, Visual Arts, Yoga, and Taekwondo."
+    },
+
+    {
+      "id": "FAC-01",
+      "category": "School facilities",
+      "question": "What laboratory facilities are available in the school?",
+      "variations": [
+        "Does the school have science and computer labs?",
+        "School mein kaun kaun si labs hain?",
+        "Practical lab facilities",
+        "Atal Tinkering Lab or STEM lab"
+      ],
+      "keywords": ["lab", "labs", "laboratory", "science", "computer", "physics", "chemistry", "biology"],
+      "answer": "[Sample Info] The sample campus includes dedicated Physics, Chemistry, Biology, Mathematics, and Computer Science laboratories, along with a STEM/Innovation Tinkering Lab equipped with basic electronics and 3D-printing tools."
+    },
+    {
+      "id": "FAC-02",
+      "category": "School facilities",
+      "question": "Is school transport or bus facility available?",
+      "variations": [
+        "Does the school provide bus service?",
+        "School bus facility hai kya?",
+        "Transport routes and safety",
+        "GPS enabled buses"
+      ],
+      "keywords": ["bus", "transport", "van", "route", "pickup", "drop", "gaadi"],
+      "answer": "[Sample Info] Yes, sample transport routes cover major nearby residential sectors. All sample school buses are equipped with GPS tracking, CCTV cameras, speed governors, and a female attendant."
+    },
+    {
+      "id": "FAC-03",
+      "category": "School facilities",
+      "question": "Tell me about the school library.",
+      "variations": [
+        "Library facilities and timings",
+        "Kitni books hain library mein?",
+        "Can students borrow books from the library?",
+        "Reading room"
+      ],
+      "keywords": ["library", "books", "reading", "borrow", "kitab", "pustakalaya"],
+      "answer": "[Sample Info] The school features Junior and Senior libraries with over 8,000 sample fiction, reference, and competitive-exam books, plus newspapers and magazines. Every class has a weekly library period and students may borrow up to 2 books for 7 days."
+    },
+    {
+      "id": "FAC-04",
+      "category": "School facilities",
+      "question": "What sports and playground facilities does the school offer?",
+      "variations": [
+        "Games and sports ground",
+        "Khelne ke liye kya suvidha hai?",
+        "Sports facilities in campus",
+        "Indoor and outdoor games"
+      ],
+      "keywords": ["sports", "playground", "ground", "cricket", "football", "basketball", "indoor", "khel"],
+      "answer": "[Sample Info] Facilities include a multipurpose athletic ground, football field, basketball and volleyball courts, cricket practice nets, and an indoor games room for chess, table tennis, and carrom."
+    },
+    {
+      "id": "FAC-05",
+      "category": "School facilities",
+      "question": "Are medical room, smart classrooms, and drinking water facilities available?",
+      "variations": [
+        "Medical and first aid facility",
+        "Smart board classrooms",
+        "Infirmary and safety on campus",
+        "CCTV and RO water"
+      ],
+      "keywords": ["medical", "infirmary", "nurse", "first aid", "smart", "classroom", "cctv", "water", "canteen"],
+      "answer": "[Sample Info] Yes. All classrooms are smart-board enabled with proper ventilation, CCTV surveillance covers corridors and gates, RO drinking water stations are on every floor, and a staffed medical infirmary handles first aid."
+    },
+
+    {
+      "id": "EXM-01",
+      "category": "Examination information",
+      "question": "What is the examination pattern for the academic year?",
+      "variations": [
+        "How many exams are held in a year?",
+        "Exam pattern kya hai?",
+        "Term 1 and Term 2 exams",
+        "Periodic tests and final exams"
+      ],
+      "keywords": ["exam", "examination", "pattern", "term", "unit", "periodic", "pariksha"],
+      "answer": "[Sample Info] The academic year is divided into two terms: Term 1 (April–September) and Term 2 (October–March). Each term includes a Periodic Test (20 marks), Internal Assessment/Notebooks/Projects (10–20 marks), and a Half-Yearly or Annual Examination (80 marks)."
+    },
+    {
+      "id": "EXM-02",
+      "category": "Examination information",
+      "question": "When are the Half-Yearly and Annual exams conducted?",
+      "variations": [
+        "Exam dates and schedule",
+        "Final exam kab hote hain?",
+        "Half yearly exam month",
+        "When is the date sheet released?"
+      ],
+      "keywords": ["dates", "schedule", "half yearly", "annual", "final", "datesheet", "kab"],
+      "answer": "[Sample Info] Half-Yearly (Term 1) exams are generally held in mid-September, and Annual (Term 2) exams take place in late February to mid-March. Date sheets are published at least 3 weeks before exams."
+    },
+    {
+      "id": "EXM-03",
+      "category": "Examination information",
+      "question": "What is the minimum passing percentage and attendance requirement?",
+      "variations": [
+        "Passing marks in exams",
+        "Pass hone ke liye kitne marks chahiye?",
+        "Minimum attendance needed for exams",
+        "Promotion criteria"
+      ],
+      "keywords": ["passing", "marks", "percentage", "attendance", "promotion", "fail", "pass"],
+      "answer": "[Sample Info] Students must score at least 33% overall (and in theory + practical separately where applicable) to pass a subject, and maintain a minimum of 75% attendance during the academic session."
+    },
+    {
+      "id": "EXM-04",
+      "category": "Examination information",
+      "question": "When are report cards issued and Parent-Teacher Meetings (PTM) held?",
+      "variations": [
+        "PTM dates and report card",
+        "Result kab aata hai?",
+        "Parent teacher meeting schedule",
+        "How do parents check exam results?"
+      ],
+      "keywords": ["result", "report card", "ptm", "parent teacher", "meeting", "marks"],
+      "answer": "[Sample Info] Report cards are shared during scheduled Parent-Teacher Meetings (PTMs), typically held 2 weeks after each term exam (early October for Term 1 and late March for Annual results)."
+    },
+    {
+      "id": "EXM-05",
+      "category": "Examination information",
+      "question": "What happens if a student misses an exam due to illness?",
+      "variations": [
+        "Medical leave during exams",
+        "Agar exam miss ho jaye toh kya karein?",
+        "Re-test policy for sick students",
+        "Absent in exam rules"
+      ],
+      "keywords": ["miss", "absent", "sick", "illness", "medical", "retest", "leave"],
+      "answer": "[Sample Info] If a student misses an exam due to genuine medical reasons, parents must inform the class teacher on the same morning and submit a valid medical certificate within 3 days. Re-assessment or average marking is decided by the Examination Cell."
+    },
+
+    {
+      "id": "HOL-01",
+      "category": "Holidays and vacations",
+      "question": "When is the summer vacation?",
+      "variations": [
+        "Summer break dates",
+        "Garmi ki chhutti kab hoti hai?",
+        "How long are summer holidays?",
+        "School reopening after summer break"
+      ],
+      "keywords": ["summer", "vacation", "break", "garmi", "chhutti", "holiday"],
+      "answer": "[Sample Info] Summer vacation is typically scheduled for about 5–6 weeks from the third week of May to the end of June. School usually reopens in the first week of July."
+    },
+    {
+      "id": "HOL-02",
+      "category": "Holidays and vacations",
+      "question": "When are the winter vacations and festive breaks?",
+      "variations": [
+        "Winter break dates",
+        "Sardi ki chhutti aur Diwali break",
+        "Christmas and Dussehra holidays",
+        "Festival vacation schedule"
+      ],
+      "keywords": ["winter", "sardi", "diwali", "dussehra", "christmas", "festival", "break"],
+      "answer": "[Sample Info] Sample festive and winter breaks include a 4-day Dussehra break (October), a 5-day Diwali break (October/November), and a 12–15 day Winter Vacation starting around December 25 to early January."
+    },
+    {
+      "id": "HOL-03",
+      "category": "Holidays and vacations",
+      "question": "Which national and public holidays does the school observe?",
+      "variations": [
+        "List of gazetted holidays",
+        "Public holidays in school calendar",
+        "Republic Day and Independence Day",
+        "Chhutti ki list"
+      ],
+      "keywords": ["national", "public", "gazetted", "holidays", "republic", "independence", "gandhi"],
+      "answer": "[Sample Info] The school remains closed for regular classes on gazetted public holidays such as Holi, Good Friday, Eid-ul-Fitr, Gandhi Jayanti, Guru Nanak Jayanti, and Christmas. Special morning celebrations are held for Republic Day (Jan 26) and Independence Day (Aug 15)."
+    },
+    {
+      "id": "HOL-04",
+      "category": "Holidays and vacations",
+      "question": "How are sudden weather or emergency holidays announced?",
+      "variations": [
+        "Rainy day or cold wave holiday notice",
+        "Barish ya thand ki chhutti kaise pata chalegi?",
+        "Emergency school closure updates",
+        "DM order holiday"
+      ],
+      "keywords": ["rain", "weather", "emergency", "notice", "sudden", "cold", "heatwave", "barish"],
+      "answer": "[Sample Info] Sudden weather closures or District Magistrate holiday orders are communicated via SMS/WhatsApp broadcast to registered parent numbers and posted on the school notice board by 7:00 AM."
+    },
+    {
+      "id": "HOL-05",
+      "category": "Holidays and vacations",
+      "question": "What is the leave application procedure for students?",
+      "variations": [
+        "How to apply for student leave?",
+        "Chhutti ke liye application kaise dein?",
+        "Leave rules for students",
+        "Medical leave note"
+      ],
+      "keywords": ["leave", "application", "absent", "permission", "sick leave"],
+      "answer": "[Sample Info] For 1–2 days of leave, parents should write a note in the student almanac/diary signed by the parent. For 3 or more days of medical leave, a formal application addressed to the Principal along with a doctor's prescription is required."
+    },
+
+    {
+      "id": "EVT-01",
+      "category": "School events",
+      "question": "What major annual events are celebrated at the school?",
+      "variations": [
+        "List of school functions and events",
+        "School mein kaun se events hote hain?",
+        "Annual Day and Sports Day",
+        "Cultural programs"
+      ],
+      "keywords": ["events", "annual", "function", "celebration", "program", "cultural"],
+      "answer": "[Sample Info] Key annual events include the Annual Cultural Day (November), Annual Sports Meet (December), Science & AI Exhibition (January), Investiture Ceremony (May), and Teachers' Day & Children's Day celebrations."
+    },
+    {
+      "id": "EVT-02",
+      "category": "School events",
+      "question": "Does the school organize a Science or AI Exhibition?",
+      "variations": [
+        "Science fair and project exhibition",
+        "Kya school mein science exhibition hoti hai?",
+        "Tech fest and innovation fair",
+        "Student project showcase"
+      ],
+      "keywords": ["exhibition", "science fair", "ai", "project", "model", "stem", "tech"],
+      "answer": "[Sample Info] Yes! The school hosts an Annual STEM, Science & AI Exhibition every January where students present working science models, robotics prototypes, and software/AI projects."
+    },
+    {
+      "id": "EVT-03",
+      "category": "School events",
+      "question": "How can students participate in inter-house and inter-school competitions?",
+      "variations": [
+        "House competitions and debates",
+        "Competition mein part kaise lein?",
+        "Olympiads, quiz, and sports trials",
+        "School house system"
+      ],
+      "keywords": ["competition", "interhouse", "interschool", "quiz", "debate", "olympiad", "house"],
+      "answer": "[Sample Info] Students are divided into four houses (Red, Blue, Green, and Yellow). Notices for debates, quizzes, art contests, Olympiads, and sports trials are announced in morning assembly and students can enroll through their House In-charge or Class Teacher."
+    },
+    {
+      "id": "EVT-04",
+      "category": "School events",
+      "question": "Are educational trips and picnics organized by the school?",
+      "variations": [
+        "School picnic and field trips",
+        "Kya school picnic ya tour par le jata hai?",
+        "Excursions and museum visits",
+        "Educational tour policy"
+      ],
+      "keywords": ["trip", "picnic", "excursion", "tour", "field", "visit"],
+      "answer": "[Sample Info] Yes, age-appropriate educational excursions (science museums, planetariums, heritage sites, and nature parks) are arranged once a year with written parent consent and teacher supervision."
+    },
+    {
+      "id": "EVT-05",
+      "category": "School events",
+      "question": "Are parents invited to Annual Day and Sports Day?",
+      "variations": [
+        "Can parents attend school functions?",
+        "Kya parents Annual Function dekh sakte hain?",
+        "Parent invitation for school events"
+      ],
+      "keywords": ["parents", "invited", "annual day", "sports day", "attend", "guests"],
+      "answer": "[Sample Info] Yes! Parents and guardians are warmly invited to major functions such as Annual Day, Sports Day, and the Science & AI Exhibition. Invitation passes are sent home a week prior to the event."
+    },
+
+    {
+      "id": "FEE-01",
+      "category": "Fees and payment information",
+      "question": "What is the sample school fee structure?",
+      "variations": [
+        "How much is the school fee?",
+        "School ki fees kitni hai?",
+        "Monthly or quarterly fee details",
+        "Tuition fee"
+      ],
+      "keywords": ["fee", "fees", "structure", "tuition", "cost", "kitni", "paisa"],
+      "answer": "[Sample Info] Sample indicative tuition fees are: Pre-Primary ₹2,800/month, Classes I–V ₹3,200/month, Classes VI–VIII ₹3,600/month, Classes IX–X ₹4,100/month, and Classes XI–XII ₹4,600/month (billed quarterly). Bus/transport fees vary by distance. Please check with the school office for actual figures."
+    },
+    {
+      "id": "FEE-02",
+      "category": "Fees and payment information",
+      "question": "How can school fees be paid?",
+      "variations": [
+        "Payment methods for fees",
+        "Fees kaise jama karein?",
+        "Online fee payment options",
+        "UPI, net banking, or cheque payment"
+      ],
+      "keywords": ["pay", "payment", "online", "upi", "cheque", "bank", "jama", "portal"],
+      "answer": "[Sample Info] Fees are collected quarterly and can be paid online via UPI, Net Banking, or Debit/Credit Card on the parent portal, or offline by crossed cheque/demand draft at the School Accounts Counter."
+    },
+    {
+      "id": "FEE-03",
+      "category": "Fees and payment information",
+      "question": "What are the fee due dates and late fee rules?",
+      "variations": [
+        "Last date to pay school fees",
+        "Late fee fine kitna lagta hai?",
+        "Quarterly fee schedule",
+        "Fee deadline"
+      ],
+      "keywords": ["due", "deadline", "last date", "late", "fine", "penalty", "quarterly"],
+      "answer": "[Sample Info] Quarterly fees are due by the 10th of April, July, October, and January. A nominal sample late fee of ₹100 per week applies after the 15th of the due month."
+    },
+    {
+      "id": "FEE-04",
+      "category": "Fees and payment information",
+      "question": "Does the school offer any sibling discount or merit scholarship?",
+      "variations": [
+        "Scholarship and fee concession",
+        "Kya sibling discount ya scholarship milti hai?",
+        "Fee waiver for meritorious students",
+        "Financial aid"
+      ],
+      "keywords": ["scholarship", "discount", "sibling", "concession", "waiver", "merit"],
+      "answer": "[Sample Info] In this sample policy, a 10% tuition fee concession is offered for the younger sibling when two or more children study together, and merit scholarships (up to 25%) are available for top academic achievers in Classes IX–XII."
+    },
+    {
+      "id": "FEE-05",
+      "category": "Fees and payment information",
+      "question": "How do I get a duplicate fee receipt or fee certificate?",
+      "variations": [
+        "Fee receipt lost",
+        "Fee receipt kaise milegi?",
+        "Income tax tuition fee certificate",
+        "Download fee receipt"
+      ],
+      "keywords": ["receipt", "certificate", "duplicate", "slip", "tax", "accounts"],
+      "answer": "[Sample Info] Duplicate fee receipts and annual tuition fee certificates can be requested from the Accounts Office during office hours (8:30 AM – 2:30 PM) with a written parent request, or downloaded from the parent fee portal."
+    },
+
+    {
+      "id": "CON-01",
+      "category": "Contact information",
+      "question": "What is the school phone number and email address?",
+      "variations": [
+        "School contact number",
+        "School ka phone number aur email kya hai?",
+        "Helpline number",
+        "How to contact the school?"
+      ],
+      "keywords": ["phone", "number", "email", "contact", "helpline", "call", "sampark"],
+      "answer": "[Sample Info] Sample Reception Helpline: +91-00000-00000 | Sample Email: info@sample-school.edu.example | Sample Admissions Desk: admissions@sample-school.edu.example. (Replace with your real school contact details.)"
+    },
+    {
+      "id": "CON-02",
+      "category": "Contact information",
+      "question": "What is the school address and location?",
+      "variations": [
+        "Where is the school located?",
+        "School kahan par hai?",
+        "Campus address",
+        "Directions to school"
+      ],
+      "keywords": ["address", "location", "where", "kahan", "campus", "map", "pata"],
+      "answer": "[Sample Info] Delhi Public School, Plot 12, Knowledge Park Road, Sample Nagar, Pin Code - 100001. Nearby landmark: City Central Park."
+    },
+    {
+      "id": "CON-03",
+      "category": "Contact information",
+      "question": "How can parents contact the Transport In-charge?",
+      "variations": [
+        "Bus driver or transport helpline",
+        "Transport office contact",
+        "School bus late ho toh kisko call karein?"
+      ],
+      "keywords": ["transport", "bus", "helpline", "driver", "incharge", "route"],
+      "answer": "[Sample Info] For bus route queries or delays, parents can contact the Sample Transport Desk at +91-00000-00001 (7:00 AM – 3:30 PM) or email transport@sample-school.edu.example."
+    },
+    {
+      "id": "CON-04",
+      "category": "Contact information",
+      "question": "How can I apply for a Transfer Certificate (TC) or Bonafide Certificate?",
+      "variations": [
+        "Where to submit TC application?",
+        "Bonafide certificate kaise banwayein?",
+        "School leaving certificate process"
+      ],
+      "keywords": ["tc", "transfer certificate", "bonafide", "leaving", "office", "admin"],
+      "answer": "[Sample Info] Applications for a Transfer Certificate (TC) or Bonafide Certificate must be submitted in writing by parents at the Admin Office at least 15 days in advance, along with library and fee clearance."
+    },
+    {
+      "id": "CON-05",
+      "category": "Contact information",
+      "question": "What is the school website and notice board portal?",
+      "variations": [
+        "Official school website link",
+        "School website kya hai?",
+        "Where are school circulars posted?"
+      ],
+      "keywords": ["website", "portal", "url", "circular", "notice", "online"],
+      "answer": "[Sample Info] Sample School Website: https://www.sample-school.edu.example. All circulars, homework updates, and event notices are posted under the 'Student & Parent Corner' section."
+    },
+
+    {
+      "id": "GEN-01",
+      "category": "General school information",
+      "question": "Tell me about the school, its motto, and vision.",
+      "variations": [
+        "About the school",
+        "School ke baare mein batao",
+        "School motto and mission",
+        "Who runs this school?"
+      ],
+      "keywords": ["about", "motto", "vision", "mission", "school", "history", "baare"],
+      "answer": "[Sample Info] Delhi Public School is a co-educational K–12 sample school (Nursery to Class XII) founded with the motto 'Knowledge, Character & Excellence'. Its vision is to blend strong academics with ethics, creativity, and digital skills."
+    },
+    {
+      "id": "GEN-02",
+      "category": "General school information",
+      "question": "What is the school uniform and dress code?",
+      "variations": [
+        "School uniform details",
+        "School dress kya hai?",
+        "Winter and summer uniform",
+        "PT uniform days"
+      ],
+      "keywords": ["uniform", "dress", "code", "kapde", "pt", "house", "shoes"],
+      "answer": "[Sample Info] Summer uniform: White half-sleeve shirt with school crest, navy blue trousers/skirt, school tie & belt, and black shoes. Winter uniform: Navy blue blazer/sweater with full-sleeve shirt. House T-shirts and white canvas shoes are worn on Wednesdays and Saturdays for PT."
+    },
+    {
+      "id": "GEN-03",
+      "category": "General school information",
+      "question": "What are the discipline and mobile phone rules for students?",
+      "variations": [
+        "Are mobile phones allowed in school?",
+        "School mein phone le ja sakte hain kya?",
+        "Student code of conduct",
+        "School rules and regulations"
+      ],
+      "keywords": ["mobile", "phone", "rules", "discipline", "conduct", "allowed", "gadget"],
+      "answer": "[Sample Info] Students are strictly not allowed to bring mobile phones, smartwatches, or personal electronic gadgets to school unless specifically permitted for a teacher-supervised project. Punctuality, neat uniform, and respectful behaviour are expected at all times."
+    },
+    {
+      "id": "GEN-04",
+      "category": "General school information",
+      "question": "What is the student-teacher ratio and class size?",
+      "variations": [
+        "How many students are in one class?",
+        "Ek class mein kitne bachche hote hain?",
+        "Teacher student ratio"
+      ],
+      "keywords": ["ratio", "class size", "students", "teachers", "section", "bachche"],
+      "answer": "[Sample Info] In this sample setup, each classroom has a maximum capacity of 32–35 students, maintaining an average student-teacher ratio of approximately 18:1 for personalized attention."
+    },
+    {
+      "id": "GEN-05",
+      "category": "General school information",
+      "question": "What can this AI School Helpdesk Chatbot help me with?",
+      "variations": [
+        "How do you work?",
+        "Tum kya kar sakte ho?",
+        "What questions can I ask here?",
+        "Helpdesk features"
+      ],
+      "keywords": ["help", "chatbot", "features", "kya", "helpdesk", "assistant", "how"],
+      "answer": "I am the AI School Helpdesk Chatbot! I can answer general questions about school timings, admissions, subjects, facilities, exams, holidays, events, fees, and contact info using our editable JSON knowledge base. For privacy, please do not share passwords, Aadhaar/ID numbers, or private student records here."
+    }
+  ]
+}
